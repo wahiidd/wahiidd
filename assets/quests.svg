@@ -1,0 +1,318 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 646" width="1400" height="646" shape-rendering="crispEdges" font-family="'Courier New', Courier, monospace">
+<rect width="1400" height="646" fill="#0a1631"/>
+<defs><pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#11244c" stroke-width="1"/></pattern></defs><rect width="1400" height="646" fill="url(#g)"/>
+<rect x="8" y="8" width="1384" height="4" fill="#2f8cff" />
+<rect x="8" y="634" width="1384" height="4" fill="#2f8cff" />
+<rect x="8" y="8" width="4" height="630" fill="#2f8cff" />
+<rect x="1388" y="8" width="4" height="630" fill="#2f8cff" />
+<rect x="16" y="16" width="12" height="4" fill="#7fd4ff" />
+<rect x="16" y="16" width="4" height="12" fill="#7fd4ff" />
+<rect x="1372" y="16" width="12" height="4" fill="#7fd4ff" />
+<rect x="1380" y="16" width="4" height="12" fill="#7fd4ff" />
+<rect x="16" y="618" width="12" height="4" fill="#7fd4ff" />
+<rect x="16" y="618" width="4" height="12" fill="#7fd4ff" />
+<rect x="1372" y="618" width="12" height="4" fill="#7fd4ff" />
+<rect x="1380" y="618" width="4" height="12" fill="#7fd4ff" />
+<text x="700" y="58" text-anchor="middle" font-size="28" fill="#d6ecff" font-weight="bold" letter-spacing="4" >QUÊTES ACCOMPLIES</text>
+<text x="700" y="88" text-anchor="middle" font-size="15" fill="#7f9cc7" letter-spacing="2" >▶ JOURNAL DE QUÊTES · 6 / 6 TERMINÉES</text>
+<rect x="1276" y="620" width="4" height="4" fill="#7fd4ff" opacity="0.5"><animate attributeName="opacity" values="0.5;.1;0.5" dur="3s" repeatCount="indefinite"/></rect>
+<rect x="36" y="620" width="4" height="4" fill="#7fd4ff" opacity="0.8"><animate attributeName="opacity" values="0.8;.1;0.8" dur="5s" repeatCount="indefinite"/></rect>
+<rect x="708" y="616" width="4" height="4" fill="#7fd4ff" opacity="0.8"><animate attributeName="opacity" values="0.8;.1;0.8" dur="5s" repeatCount="indefinite"/></rect>
+<rect x="948" y="624" width="4" height="4" fill="#7fd4ff" opacity="0.3"><animate attributeName="opacity" values="0.3;.1;0.3" dur="3s" repeatCount="indefinite"/></rect>
+<rect x="128" y="616" width="4" height="4" fill="#7fd4ff" opacity="0.3"><animate attributeName="opacity" values="0.3;.1;0.3" dur="2s" repeatCount="indefinite"/></rect>
+<rect x="232" y="620" width="4" height="4" fill="#7fd4ff" opacity="0.3"><animate attributeName="opacity" values="0.3;.1;0.3" dur="3s" repeatCount="indefinite"/></rect>
+<rect x="200" y="620" width="4" height="4" fill="#7fd4ff" opacity="0.3"><animate attributeName="opacity" values="0.3;.1;0.3" dur="5s" repeatCount="indefinite"/></rect>
+<rect x="720" y="616" width="4" height="4" fill="#7fd4ff" opacity="0.3"><animate attributeName="opacity" values="0.3;.1;0.3" dur="2s" repeatCount="indefinite"/></rect>
+<rect x="136" y="624" width="4" height="4" fill="#7fd4ff" opacity="0.5"><animate attributeName="opacity" values="0.5;.1;0.5" dur="3s" repeatCount="indefinite"/></rect>
+<rect x="508" y="624" width="4" height="4" fill="#7fd4ff" opacity="0.8"><animate attributeName="opacity" values="0.8;.1;0.8" dur="2s" repeatCount="indefinite"/></rect>
+<rect x="40" y="116" width="424" height="234" fill="#0d2a5c" stroke="#7fd4ff" stroke-width="3"/>
+<rect x="38" y="114" width="6" height="6" fill="#0a1631" />
+<rect x="460" y="114" width="6" height="6" fill="#0a1631" />
+<rect x="38" y="346" width="6" height="6" fill="#0a1631" />
+<rect x="460" y="346" width="6" height="6" fill="#0a1631" />
+<rect x="93" y="134" width="5" height="5" fill="#7fd4ff" />
+<rect x="88" y="139" width="5" height="5" fill="#7fd4ff" />
+<rect x="93" y="139" width="5" height="5" fill="#7fd4ff" />
+<rect x="83" y="144" width="5" height="5" fill="#7fd4ff" />
+<rect x="88" y="144" width="5" height="5" fill="#7fd4ff" />
+<rect x="58" y="149" width="5" height="5" fill="#7fd4ff" />
+<rect x="73" y="149" width="5" height="5" fill="#7fd4ff" />
+<rect x="78" y="149" width="5" height="5" fill="#7fd4ff" />
+<rect x="83" y="149" width="5" height="5" fill="#7fd4ff" />
+<rect x="63" y="154" width="5" height="5" fill="#7fd4ff" />
+<rect x="68" y="154" width="5" height="5" fill="#7fd4ff" />
+<rect x="73" y="154" width="5" height="5" fill="#7fd4ff" />
+<rect x="78" y="154" width="5" height="5" fill="#7fd4ff" />
+<rect x="68" y="159" width="5" height="5" fill="#7fd4ff" />
+<rect x="73" y="159" width="5" height="5" fill="#7fd4ff" />
+<rect x="63" y="164" width="5" height="5" fill="#7fd4ff" />
+<rect x="73" y="164" width="5" height="5" fill="#7fd4ff" />
+<rect x="78" y="164" width="5" height="5" fill="#7fd4ff" />
+<rect x="58" y="169" width="5" height="5" fill="#7fd4ff" />
+<rect x="88" y="169" width="5" height="5" fill="#7fd4ff" />
+<text x="112" y="152" text-anchor="start" font-size="18" fill="#d6ecff" font-weight="bold" >ASSURANCES BIAT</text>
+<text x="112" y="174" text-anchor="start" font-size="12" fill="#7fd4ff" font-weight="bold" letter-spacing="1" >QUÊTE PRINCIPALE</text>
+<text x="60" y="208" text-anchor="start" font-size="13.5" fill="#d6ecff" >Prédire le risque de rachat des contrats,</text>
+<text x="60" y="227" text-anchor="start" font-size="13.5" fill="#d6ecff" >comparer les modèles (KDE) et expliquer les</text>
+<text x="60" y="246" text-anchor="start" font-size="13.5" fill="#d6ecff" >résultats avec SHAP + rapports IA.</text>
+<rect x="60" y="292" width="384" height="2" fill="#2f8cff" opacity=".6"/>
+<text x="60" y="316" text-anchor="start" font-size="13" fill="#7f9cc7" >⚙ Python · Flask · Next.js · Docker · Ollama</text>
+<text x="60" y="336" text-anchor="start" font-size="13" fill="#5dffa0" font-weight="bold" >✓ COMPLÉTÉE</text>
+<text x="444" y="336" text-anchor="end" font-size="13" fill="#ffd34d" font-weight="bold" >★ DÉMO EN LIGNE</text>
+<rect x="488" y="116" width="424" height="234" fill="#0d2a5c" stroke="#ffd34d" stroke-width="3"/>
+<rect x="486" y="114" width="6" height="6" fill="#0a1631" />
+<rect x="908" y="114" width="6" height="6" fill="#0a1631" />
+<rect x="486" y="346" width="6" height="6" fill="#0a1631" />
+<rect x="908" y="346" width="6" height="6" fill="#0a1631" />
+<rect x="516" y="134" width="5" height="5" fill="#ffd34d" />
+<rect x="521" y="134" width="5" height="5" fill="#ffd34d" />
+<rect x="536" y="134" width="5" height="5" fill="#ffd34d" />
+<rect x="541" y="134" width="5" height="5" fill="#ffd34d" />
+<rect x="516" y="139" width="5" height="5" fill="#ffd34d" />
+<rect x="521" y="139" width="5" height="5" fill="#ffd34d" />
+<rect x="526" y="139" width="5" height="5" fill="#ffd34d" />
+<rect x="531" y="139" width="5" height="5" fill="#ffd34d" />
+<rect x="536" y="139" width="5" height="5" fill="#ffd34d" />
+<rect x="511" y="144" width="5" height="5" fill="#ffd34d" />
+<rect x="516" y="144" width="5" height="5" fill="#ffd34d" />
+<rect x="526" y="144" width="5" height="5" fill="#ffd34d" />
+<rect x="531" y="144" width="5" height="5" fill="#ffd34d" />
+<rect x="536" y="144" width="5" height="5" fill="#ffd34d" />
+<rect x="506" y="149" width="5" height="5" fill="#ffd34d" />
+<rect x="511" y="149" width="5" height="5" fill="#ffd34d" />
+<rect x="516" y="149" width="5" height="5" fill="#ffd34d" />
+<rect x="521" y="149" width="5" height="5" fill="#ffd34d" />
+<rect x="526" y="149" width="5" height="5" fill="#ffd34d" />
+<rect x="531" y="149" width="5" height="5" fill="#ffd34d" />
+<rect x="536" y="149" width="5" height="5" fill="#ffd34d" />
+<rect x="506" y="154" width="5" height="5" fill="#ffd34d" />
+<rect x="511" y="154" width="5" height="5" fill="#ffd34d" />
+<rect x="516" y="154" width="5" height="5" fill="#ffd34d" />
+<rect x="521" y="154" width="5" height="5" fill="#ffd34d" />
+<rect x="526" y="154" width="5" height="5" fill="#ffd34d" />
+<rect x="531" y="154" width="5" height="5" fill="#ffd34d" />
+<rect x="536" y="154" width="5" height="5" fill="#ffd34d" />
+<rect x="541" y="154" width="5" height="5" fill="#ffd34d" />
+<rect x="511" y="159" width="5" height="5" fill="#ffd34d" />
+<rect x="516" y="159" width="5" height="5" fill="#ffd34d" />
+<rect x="521" y="159" width="5" height="5" fill="#ffd34d" />
+<rect x="526" y="159" width="5" height="5" fill="#ffd34d" />
+<rect x="531" y="159" width="5" height="5" fill="#ffd34d" />
+<rect x="536" y="159" width="5" height="5" fill="#ffd34d" />
+<rect x="541" y="159" width="5" height="5" fill="#ffd34d" />
+<rect x="516" y="164" width="5" height="5" fill="#ffd34d" />
+<rect x="521" y="164" width="5" height="5" fill="#ffd34d" />
+<rect x="531" y="164" width="5" height="5" fill="#ffd34d" />
+<rect x="541" y="164" width="5" height="5" fill="#ffd34d" />
+<rect x="511" y="169" width="5" height="5" fill="#ffd34d" />
+<rect x="516" y="169" width="5" height="5" fill="#ffd34d" />
+<rect x="531" y="169" width="5" height="5" fill="#ffd34d" />
+<text x="560" y="152" text-anchor="start" font-size="18" fill="#d6ecff" font-weight="bold" >AFIFA &amp; AFIF</text>
+<text x="560" y="174" text-anchor="start" font-size="12" fill="#ffd34d" font-weight="bold" letter-spacing="1" >BOSS · HACKATHON AFI</text>
+<text x="508" y="208" text-anchor="start" font-size="13.5" fill="#d6ecff" >Agente IA vocale en 8 langues sur 185 zones</text>
+<text x="508" y="227" text-anchor="start" font-size="13.5" fill="#d6ecff" >industrielles + assistant interne avec</text>
+<text x="508" y="246" text-anchor="start" font-size="13.5" fill="#d6ecff" >validation humaine.</text>
+<rect x="508" y="292" width="384" height="2" fill="#2f8cff" opacity=".6"/>
+<text x="508" y="316" text-anchor="start" font-size="13" fill="#7f9cc7" >⚙ FastAPI · Next.js · Ollama · Three.js</text>
+<text x="508" y="336" text-anchor="start" font-size="13" fill="#5dffa0" font-weight="bold" >✓ COMPLÉTÉE</text>
+<text x="892" y="336" text-anchor="end" font-size="13" fill="#ffd34d" font-weight="bold" >★ 300/300 TESTS</text>
+<rect x="936" y="116" width="424" height="234" fill="#0d2a5c" stroke="#7fd4ff" stroke-width="3"/>
+<rect x="934" y="114" width="6" height="6" fill="#0a1631" />
+<rect x="1356" y="114" width="6" height="6" fill="#0a1631" />
+<rect x="934" y="346" width="6" height="6" fill="#0a1631" />
+<rect x="1356" y="346" width="6" height="6" fill="#0a1631" />
+<rect x="954" y="134" width="5" height="5" fill="#7fd4ff" />
+<rect x="964" y="134" width="5" height="5" fill="#7fd4ff" />
+<rect x="979" y="134" width="5" height="5" fill="#7fd4ff" />
+<rect x="989" y="134" width="5" height="5" fill="#7fd4ff" />
+<rect x="954" y="139" width="5" height="5" fill="#7fd4ff" />
+<rect x="959" y="139" width="5" height="5" fill="#7fd4ff" />
+<rect x="964" y="139" width="5" height="5" fill="#7fd4ff" />
+<rect x="979" y="139" width="5" height="5" fill="#7fd4ff" />
+<rect x="984" y="139" width="5" height="5" fill="#7fd4ff" />
+<rect x="989" y="139" width="5" height="5" fill="#7fd4ff" />
+<rect x="954" y="144" width="5" height="5" fill="#7fd4ff" />
+<rect x="959" y="144" width="5" height="5" fill="#7fd4ff" />
+<rect x="964" y="144" width="5" height="5" fill="#7fd4ff" />
+<rect x="969" y="144" width="5" height="5" fill="#7fd4ff" />
+<rect x="974" y="144" width="5" height="5" fill="#7fd4ff" />
+<rect x="979" y="144" width="5" height="5" fill="#7fd4ff" />
+<rect x="984" y="144" width="5" height="5" fill="#7fd4ff" />
+<rect x="989" y="144" width="5" height="5" fill="#7fd4ff" />
+<rect x="959" y="149" width="5" height="5" fill="#7fd4ff" />
+<rect x="964" y="149" width="5" height="5" fill="#7fd4ff" />
+<rect x="969" y="149" width="5" height="5" fill="#7fd4ff" />
+<rect x="974" y="149" width="5" height="5" fill="#7fd4ff" />
+<rect x="979" y="149" width="5" height="5" fill="#7fd4ff" />
+<rect x="984" y="149" width="5" height="5" fill="#7fd4ff" />
+<rect x="959" y="154" width="5" height="5" fill="#7fd4ff" />
+<rect x="964" y="154" width="5" height="5" fill="#7fd4ff" />
+<rect x="979" y="154" width="5" height="5" fill="#7fd4ff" />
+<rect x="984" y="154" width="5" height="5" fill="#7fd4ff" />
+<rect x="959" y="159" width="5" height="5" fill="#7fd4ff" />
+<rect x="964" y="159" width="5" height="5" fill="#7fd4ff" />
+<rect x="979" y="159" width="5" height="5" fill="#7fd4ff" />
+<rect x="984" y="159" width="5" height="5" fill="#7fd4ff" />
+<rect x="959" y="164" width="5" height="5" fill="#7fd4ff" />
+<rect x="984" y="164" width="5" height="5" fill="#7fd4ff" />
+<rect x="959" y="169" width="5" height="5" fill="#7fd4ff" />
+<rect x="984" y="169" width="5" height="5" fill="#7fd4ff" />
+<text x="1008" y="152" text-anchor="start" font-size="18" fill="#d6ecff" font-weight="bold" >IHEC ENGLISH ACADEMY</text>
+<text x="1008" y="174" text-anchor="start" font-size="12" fill="#7fd4ff" font-weight="bold" letter-spacing="1" >QUÊTE DE GUILDE</text>
+<text x="956" y="208" text-anchor="start" font-size="13.5" fill="#d6ecff" >Site web de l'académie d'anglais de l'IHEC,</text>
+<text x="956" y="227" text-anchor="start" font-size="13.5" fill="#d6ecff" >dont je suis membre fondateur.</text>
+<rect x="956" y="292" width="384" height="2" fill="#2f8cff" opacity=".6"/>
+<text x="956" y="316" text-anchor="start" font-size="13" fill="#7f9cc7" >⚙ Astro</text>
+<text x="956" y="336" text-anchor="start" font-size="13" fill="#5dffa0" font-weight="bold" >✓ COMPLÉTÉE</text>
+<text x="1340" y="336" text-anchor="end" font-size="13" fill="#ffd34d" font-weight="bold" >★ DÉMO EN LIGNE</text>
+<rect x="40" y="374" width="424" height="234" fill="#0d2a5c" stroke="#7fd4ff" stroke-width="3"/>
+<rect x="38" y="372" width="6" height="6" fill="#0a1631" />
+<rect x="460" y="372" width="6" height="6" fill="#0a1631" />
+<rect x="38" y="604" width="6" height="6" fill="#0a1631" />
+<rect x="460" y="604" width="6" height="6" fill="#0a1631" />
+<rect x="63" y="392" width="5" height="5" fill="#7fd4ff" />
+<rect x="68" y="392" width="5" height="5" fill="#7fd4ff" />
+<rect x="83" y="392" width="5" height="5" fill="#7fd4ff" />
+<rect x="88" y="392" width="5" height="5" fill="#7fd4ff" />
+<rect x="58" y="397" width="5" height="5" fill="#7fd4ff" />
+<rect x="63" y="397" width="5" height="5" fill="#7fd4ff" />
+<rect x="68" y="397" width="5" height="5" fill="#7fd4ff" />
+<rect x="73" y="397" width="5" height="5" fill="#7fd4ff" />
+<rect x="78" y="397" width="5" height="5" fill="#7fd4ff" />
+<rect x="83" y="397" width="5" height="5" fill="#7fd4ff" />
+<rect x="88" y="397" width="5" height="5" fill="#7fd4ff" />
+<rect x="93" y="397" width="5" height="5" fill="#7fd4ff" />
+<rect x="58" y="402" width="5" height="5" fill="#7fd4ff" />
+<rect x="63" y="402" width="5" height="5" fill="#7fd4ff" />
+<rect x="68" y="402" width="5" height="5" fill="#7fd4ff" />
+<rect x="73" y="402" width="5" height="5" fill="#7fd4ff" />
+<rect x="78" y="402" width="5" height="5" fill="#7fd4ff" />
+<rect x="83" y="402" width="5" height="5" fill="#7fd4ff" />
+<rect x="88" y="402" width="5" height="5" fill="#7fd4ff" />
+<rect x="93" y="402" width="5" height="5" fill="#7fd4ff" />
+<rect x="58" y="407" width="5" height="5" fill="#7fd4ff" />
+<rect x="63" y="407" width="5" height="5" fill="#7fd4ff" />
+<rect x="68" y="407" width="5" height="5" fill="#7fd4ff" />
+<rect x="73" y="407" width="5" height="5" fill="#7fd4ff" />
+<rect x="78" y="407" width="5" height="5" fill="#7fd4ff" />
+<rect x="83" y="407" width="5" height="5" fill="#7fd4ff" />
+<rect x="88" y="407" width="5" height="5" fill="#7fd4ff" />
+<rect x="93" y="407" width="5" height="5" fill="#7fd4ff" />
+<rect x="63" y="412" width="5" height="5" fill="#7fd4ff" />
+<rect x="68" y="412" width="5" height="5" fill="#7fd4ff" />
+<rect x="73" y="412" width="5" height="5" fill="#7fd4ff" />
+<rect x="78" y="412" width="5" height="5" fill="#7fd4ff" />
+<rect x="83" y="412" width="5" height="5" fill="#7fd4ff" />
+<rect x="88" y="412" width="5" height="5" fill="#7fd4ff" />
+<rect x="68" y="417" width="5" height="5" fill="#7fd4ff" />
+<rect x="73" y="417" width="5" height="5" fill="#7fd4ff" />
+<rect x="78" y="417" width="5" height="5" fill="#7fd4ff" />
+<rect x="83" y="417" width="5" height="5" fill="#7fd4ff" />
+<rect x="73" y="422" width="5" height="5" fill="#7fd4ff" />
+<rect x="78" y="422" width="5" height="5" fill="#7fd4ff" />
+<text x="112" y="410" text-anchor="start" font-size="18" fill="#d6ecff" font-weight="bold" >HECTOR</text>
+<text x="112" y="432" text-anchor="start" font-size="12" fill="#7fd4ff" font-weight="bold" letter-spacing="1" >QUÊTE IA</text>
+<text x="60" y="466" text-anchor="start" font-size="13.5" fill="#d6ecff" >Avatar animé en pixel art qui voit (OpenCV),</text>
+<text x="60" y="485" text-anchor="start" font-size="13.5" fill="#d6ecff" >écoute et lit (reconnaissance vocale, OCR) et</text>
+<text x="60" y="504" text-anchor="start" font-size="13.5" fill="#d6ecff" >répond avec un LLM (Mistral via Ollama). Ses</text>
+<text x="60" y="523" text-anchor="start" font-size="13.5" fill="#d6ecff" >expressions suivent l'émotion du texte.</text>
+<rect x="60" y="550" width="384" height="2" fill="#2f8cff" opacity=".6"/>
+<text x="60" y="574" text-anchor="start" font-size="13" fill="#7f9cc7" >⚙ Python · Flask · ReactJS · OpenCV · gTTS</text>
+<text x="60" y="594" text-anchor="start" font-size="13" fill="#5dffa0" font-weight="bold" >✓ COMPLÉTÉE</text>
+<text x="444" y="594" text-anchor="end" font-size="13" fill="#ffd34d" font-weight="bold" >★ AVATAR IA</text>
+<rect x="488" y="374" width="424" height="234" fill="#0d2a5c" stroke="#7fd4ff" stroke-width="3"/>
+<rect x="486" y="372" width="6" height="6" fill="#0a1631" />
+<rect x="908" y="372" width="6" height="6" fill="#0a1631" />
+<rect x="486" y="604" width="6" height="6" fill="#0a1631" />
+<rect x="908" y="604" width="6" height="6" fill="#0a1631" />
+<rect x="511" y="392" width="5" height="5" fill="#7fd4ff" />
+<rect x="516" y="392" width="5" height="5" fill="#7fd4ff" />
+<rect x="521" y="392" width="5" height="5" fill="#7fd4ff" />
+<rect x="526" y="392" width="5" height="5" fill="#7fd4ff" />
+<rect x="531" y="392" width="5" height="5" fill="#7fd4ff" />
+<rect x="536" y="392" width="5" height="5" fill="#7fd4ff" />
+<rect x="506" y="397" width="5" height="5" fill="#7fd4ff" />
+<rect x="541" y="397" width="5" height="5" fill="#7fd4ff" />
+<rect x="511" y="402" width="5" height="5" fill="#7fd4ff" />
+<rect x="521" y="402" width="5" height="5" fill="#7fd4ff" />
+<rect x="526" y="402" width="5" height="5" fill="#7fd4ff" />
+<rect x="536" y="402" width="5" height="5" fill="#7fd4ff" />
+<rect x="511" y="407" width="5" height="5" fill="#7fd4ff" />
+<rect x="536" y="407" width="5" height="5" fill="#7fd4ff" />
+<rect x="511" y="412" width="5" height="5" fill="#7fd4ff" />
+<rect x="521" y="412" width="5" height="5" fill="#7fd4ff" />
+<rect x="526" y="412" width="5" height="5" fill="#7fd4ff" />
+<rect x="531" y="412" width="5" height="5" fill="#7fd4ff" />
+<rect x="511" y="417" width="5" height="5" fill="#7fd4ff" />
+<rect x="536" y="417" width="5" height="5" fill="#7fd4ff" />
+<rect x="506" y="422" width="5" height="5" fill="#7fd4ff" />
+<rect x="541" y="422" width="5" height="5" fill="#7fd4ff" />
+<rect x="511" y="427" width="5" height="5" fill="#7fd4ff" />
+<rect x="516" y="427" width="5" height="5" fill="#7fd4ff" />
+<rect x="521" y="427" width="5" height="5" fill="#7fd4ff" />
+<rect x="526" y="427" width="5" height="5" fill="#7fd4ff" />
+<rect x="531" y="427" width="5" height="5" fill="#7fd4ff" />
+<rect x="536" y="427" width="5" height="5" fill="#7fd4ff" />
+<text x="560" y="410" text-anchor="start" font-size="18" fill="#d6ecff" font-weight="bold" >RESIDANAT TRACKER</text>
+<text x="560" y="432" text-anchor="start" font-size="12" fill="#7fd4ff" font-weight="bold" letter-spacing="1" >QUÊTE ANNEXE</text>
+<text x="508" y="466" text-anchor="start" font-size="13.5" fill="#d6ecff" >Planificateur de révision pour le concours de</text>
+<text x="508" y="485" text-anchor="start" font-size="13.5" fill="#d6ecff" >résidanat en médecine : objectifs par</text>
+<text x="508" y="504" text-anchor="start" font-size="13.5" fill="#d6ecff" >spécialité, planning généré automatiquement,</text>
+<text x="508" y="523" text-anchor="start" font-size="13.5" fill="#d6ecff" >calendrier et suivi de progression.</text>
+<rect x="508" y="550" width="384" height="2" fill="#2f8cff" opacity=".6"/>
+<text x="508" y="574" text-anchor="start" font-size="13" fill="#7f9cc7" >⚙ Next.js · TypeScript · Supabase</text>
+<text x="508" y="594" text-anchor="start" font-size="13" fill="#5dffa0" font-weight="bold" >✓ COMPLÉTÉE</text>
+<text x="892" y="594" text-anchor="end" font-size="13" fill="#ffd34d" font-weight="bold" >★ DÉMO EN LIGNE</text>
+<rect x="936" y="374" width="424" height="234" fill="#0d2a5c" stroke="#7fd4ff" stroke-width="3"/>
+<rect x="934" y="372" width="6" height="6" fill="#0a1631" />
+<rect x="1356" y="372" width="6" height="6" fill="#0a1631" />
+<rect x="934" y="604" width="6" height="6" fill="#0a1631" />
+<rect x="1356" y="604" width="6" height="6" fill="#0a1631" />
+<rect x="964" y="392" width="5" height="5" fill="#7fd4ff" />
+<rect x="969" y="392" width="5" height="5" fill="#7fd4ff" />
+<rect x="974" y="392" width="5" height="5" fill="#7fd4ff" />
+<rect x="979" y="392" width="5" height="5" fill="#7fd4ff" />
+<rect x="964" y="397" width="5" height="5" fill="#7fd4ff" />
+<rect x="979" y="397" width="5" height="5" fill="#7fd4ff" />
+<rect x="954" y="402" width="5" height="5" fill="#7fd4ff" />
+<rect x="959" y="402" width="5" height="5" fill="#7fd4ff" />
+<rect x="964" y="402" width="5" height="5" fill="#7fd4ff" />
+<rect x="969" y="402" width="5" height="5" fill="#7fd4ff" />
+<rect x="974" y="402" width="5" height="5" fill="#7fd4ff" />
+<rect x="979" y="402" width="5" height="5" fill="#7fd4ff" />
+<rect x="984" y="402" width="5" height="5" fill="#7fd4ff" />
+<rect x="989" y="402" width="5" height="5" fill="#7fd4ff" />
+<rect x="954" y="407" width="5" height="5" fill="#7fd4ff" />
+<rect x="989" y="407" width="5" height="5" fill="#7fd4ff" />
+<rect x="954" y="412" width="5" height="5" fill="#7fd4ff" />
+<rect x="959" y="412" width="5" height="5" fill="#7fd4ff" />
+<rect x="964" y="412" width="5" height="5" fill="#7fd4ff" />
+<rect x="969" y="412" width="5" height="5" fill="#7fd4ff" />
+<rect x="974" y="412" width="5" height="5" fill="#7fd4ff" />
+<rect x="979" y="412" width="5" height="5" fill="#7fd4ff" />
+<rect x="984" y="412" width="5" height="5" fill="#7fd4ff" />
+<rect x="989" y="412" width="5" height="5" fill="#7fd4ff" />
+<rect x="954" y="417" width="5" height="5" fill="#7fd4ff" />
+<rect x="969" y="417" width="5" height="5" fill="#7fd4ff" />
+<rect x="974" y="417" width="5" height="5" fill="#7fd4ff" />
+<rect x="989" y="417" width="5" height="5" fill="#7fd4ff" />
+<rect x="954" y="422" width="5" height="5" fill="#7fd4ff" />
+<rect x="989" y="422" width="5" height="5" fill="#7fd4ff" />
+<rect x="954" y="427" width="5" height="5" fill="#7fd4ff" />
+<rect x="959" y="427" width="5" height="5" fill="#7fd4ff" />
+<rect x="964" y="427" width="5" height="5" fill="#7fd4ff" />
+<rect x="969" y="427" width="5" height="5" fill="#7fd4ff" />
+<rect x="974" y="427" width="5" height="5" fill="#7fd4ff" />
+<rect x="979" y="427" width="5" height="5" fill="#7fd4ff" />
+<rect x="984" y="427" width="5" height="5" fill="#7fd4ff" />
+<rect x="989" y="427" width="5" height="5" fill="#7fd4ff" />
+<text x="1008" y="410" text-anchor="start" font-size="18" fill="#d6ecff" font-weight="bold" >EPISTEMIA</text>
+<text x="1008" y="432" text-anchor="start" font-size="12" fill="#7fd4ff" font-weight="bold" letter-spacing="1" >QUÊTE ÉDUCATIVE</text>
+<text x="956" y="466" text-anchor="start" font-size="13.5" fill="#d6ecff" >Jeu de plateau interactif multijoueur pour</text>
+<text x="956" y="485" text-anchor="start" font-size="13.5" fill="#d6ecff" >apprendre l'épistémologie en s'amusant. Conçu</text>
+<text x="956" y="504" text-anchor="start" font-size="13.5" fill="#d6ecff" >et déployé en ligne.</text>
+<rect x="956" y="550" width="384" height="2" fill="#2f8cff" opacity=".6"/>
+<text x="956" y="574" text-anchor="start" font-size="13" fill="#7f9cc7" >⚙ JavaScript</text>
+<text x="956" y="594" text-anchor="start" font-size="13" fill="#5dffa0" font-weight="bold" >✓ COMPLÉTÉE</text>
+<text x="1340" y="594" text-anchor="end" font-size="13" fill="#ffd34d" font-weight="bold" >★ DÉMO EN LIGNE</text>
+</svg>

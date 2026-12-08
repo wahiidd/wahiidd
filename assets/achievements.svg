@@ -1,0 +1,307 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 550" width="1400" height="550" shape-rendering="crispEdges" font-family="'Courier New', Courier, monospace">
+<rect width="1400" height="550" fill="#0a1631"/>
+<defs><pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#11244c" stroke-width="1"/></pattern></defs><rect width="1400" height="550" fill="url(#g)"/>
+<rect x="8" y="8" width="1384" height="4" fill="#2f8cff" />
+<rect x="8" y="538" width="1384" height="4" fill="#2f8cff" />
+<rect x="8" y="8" width="4" height="534" fill="#2f8cff" />
+<rect x="1388" y="8" width="4" height="534" fill="#2f8cff" />
+<rect x="16" y="16" width="12" height="4" fill="#7fd4ff" />
+<rect x="16" y="16" width="4" height="12" fill="#7fd4ff" />
+<rect x="1372" y="16" width="12" height="4" fill="#7fd4ff" />
+<rect x="1380" y="16" width="4" height="12" fill="#7fd4ff" />
+<rect x="16" y="522" width="12" height="4" fill="#7fd4ff" />
+<rect x="16" y="522" width="4" height="12" fill="#7fd4ff" />
+<rect x="1372" y="522" width="12" height="4" fill="#7fd4ff" />
+<rect x="1380" y="522" width="4" height="12" fill="#7fd4ff" />
+<text x="700" y="58" text-anchor="middle" font-size="28" fill="#d6ecff" font-weight="bold" letter-spacing="4" >SUCCÈS DÉBLOQUÉS</text>
+<text x="700" y="88" text-anchor="middle" font-size="15" fill="#7f9cc7" letter-spacing="2" >▶ 6 / 6 SUCCÈS · COMPLÉTION 100 %</text>
+<rect x="1168" y="528" width="4" height="4" fill="#7fd4ff" opacity="0.5"><animate attributeName="opacity" values="0.5;.1;0.5" dur="3s" repeatCount="indefinite"/></rect>
+<rect x="1072" y="528" width="4" height="4" fill="#7fd4ff" opacity="0.8"><animate attributeName="opacity" values="0.8;.1;0.8" dur="3s" repeatCount="indefinite"/></rect>
+<rect x="936" y="524" width="4" height="4" fill="#7fd4ff" opacity="0.3"><animate attributeName="opacity" values="0.3;.1;0.3" dur="2s" repeatCount="indefinite"/></rect>
+<rect x="1240" y="528" width="4" height="4" fill="#7fd4ff" opacity="0.5"><animate attributeName="opacity" values="0.5;.1;0.5" dur="3s" repeatCount="indefinite"/></rect>
+<rect x="1104" y="520" width="4" height="4" fill="#7fd4ff" opacity="0.3"><animate attributeName="opacity" values="0.3;.1;0.3" dur="2s" repeatCount="indefinite"/></rect>
+<rect x="516" y="520" width="4" height="4" fill="#7fd4ff" opacity="0.5"><animate attributeName="opacity" values="0.5;.1;0.5" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="1232" y="524" width="4" height="4" fill="#7fd4ff" opacity="0.8"><animate attributeName="opacity" values="0.8;.1;0.8" dur="3s" repeatCount="indefinite"/></rect>
+<rect x="1044" y="520" width="4" height="4" fill="#7fd4ff" opacity="0.8"><animate attributeName="opacity" values="0.8;.1;0.8" dur="2s" repeatCount="indefinite"/></rect>
+<rect x="1364" y="524" width="4" height="4" fill="#7fd4ff" opacity="0.5"><animate attributeName="opacity" values="0.5;.1;0.5" dur="2s" repeatCount="indefinite"/></rect>
+<rect x="668" y="524" width="4" height="4" fill="#7fd4ff" opacity="0.8"><animate attributeName="opacity" values="0.8;.1;0.8" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="48" y="106" width="1304" height="14" fill="none" stroke="#2f8cff" stroke-width="2"/>
+<rect x="51" y="109" width="1298" height="8" fill="#ffd34d"><animate attributeName="width" values="0;1298" dur="2s" fill="freeze"/></rect>
+<rect x="48" y="144" width="640" height="104" fill="#0d2a5c" stroke="#ffd34d" stroke-width="3"/>
+<rect x="46" y="142" width="6" height="6" fill="#0a1631" />
+<rect x="684" y="142" width="6" height="6" fill="#0a1631" />
+<rect x="46" y="244" width="6" height="6" fill="#0a1631" />
+<rect x="684" y="244" width="6" height="6" fill="#0a1631" />
+<rect x="64" y="160" width="72" height="72" fill="#0a1631" stroke="#ffd34d" stroke-width="3"/>
+<rect x="76" y="172" width="6" height="6" fill="#ffd34d" />
+<rect x="118" y="172" width="6" height="6" fill="#ffd34d" />
+<rect x="76" y="178" width="6" height="6" fill="#ffd34d" />
+<rect x="82" y="178" width="6" height="6" fill="#ffd34d" />
+<rect x="112" y="178" width="6" height="6" fill="#ffd34d" />
+<rect x="118" y="178" width="6" height="6" fill="#ffd34d" />
+<rect x="82" y="184" width="6" height="6" fill="#ffd34d" />
+<rect x="88" y="184" width="6" height="6" fill="#ffd34d" />
+<rect x="106" y="184" width="6" height="6" fill="#ffd34d" />
+<rect x="112" y="184" width="6" height="6" fill="#ffd34d" />
+<rect x="88" y="190" width="6" height="6" fill="#ffd34d" />
+<rect x="94" y="190" width="6" height="6" fill="#ffd34d" />
+<rect x="100" y="190" width="6" height="6" fill="#ffd34d" />
+<rect x="106" y="190" width="6" height="6" fill="#ffd34d" />
+<rect x="82" y="196" width="6" height="6" fill="#ffd34d" />
+<rect x="112" y="196" width="6" height="6" fill="#ffd34d" />
+<rect x="76" y="202" width="6" height="6" fill="#ffd34d" />
+<rect x="94" y="202" width="6" height="6" fill="#ffd34d" />
+<rect x="100" y="202" width="6" height="6" fill="#ffd34d" />
+<rect x="118" y="202" width="6" height="6" fill="#ffd34d" />
+<rect x="76" y="208" width="6" height="6" fill="#ffd34d" />
+<rect x="94" y="208" width="6" height="6" fill="#ffd34d" />
+<rect x="100" y="208" width="6" height="6" fill="#ffd34d" />
+<rect x="118" y="208" width="6" height="6" fill="#ffd34d" />
+<rect x="82" y="214" width="6" height="6" fill="#ffd34d" />
+<rect x="112" y="214" width="6" height="6" fill="#ffd34d" />
+<rect x="88" y="220" width="6" height="6" fill="#ffd34d" />
+<rect x="94" y="220" width="6" height="6" fill="#ffd34d" />
+<rect x="100" y="220" width="6" height="6" fill="#ffd34d" />
+<rect x="106" y="220" width="6" height="6" fill="#ffd34d" />
+<text x="156" y="174" text-anchor="start" font-size="11" fill="#7f9cc7" letter-spacing="2" >SUCCÈS DÉBLOQUÉ</text>
+<text x="156" y="198" text-anchor="start" font-size="18" fill="#ffd34d" font-weight="bold" >MAJOR DE PROMOTION</text>
+<text x="156" y="220" text-anchor="start" font-size="14" fill="#d6ecff" >Master Big Data Analytics &amp; E-Commerce</text>
+<text x="156" y="238" text-anchor="start" font-size="13" fill="#7f9cc7" >IHEC Carthage · Mention Très Bien</text>
+<text x="670" y="174" text-anchor="end" font-size="13" fill="#5dffa0" font-weight="bold" >+100 XP</text>
+<rect x="712" y="144" width="640" height="104" fill="#0d2a5c" stroke="#ffd34d" stroke-width="3"/>
+<rect x="710" y="142" width="6" height="6" fill="#0a1631" />
+<rect x="1348" y="142" width="6" height="6" fill="#0a1631" />
+<rect x="710" y="244" width="6" height="6" fill="#0a1631" />
+<rect x="1348" y="244" width="6" height="6" fill="#0a1631" />
+<rect x="728" y="160" width="72" height="72" fill="#0a1631" stroke="#ffd34d" stroke-width="3"/>
+<rect x="752" y="172" width="6" height="6" fill="#ffd34d" />
+<rect x="758" y="172" width="6" height="6" fill="#ffd34d" />
+<rect x="776" y="172" width="6" height="6" fill="#ffd34d" />
+<rect x="782" y="172" width="6" height="6" fill="#ffd34d" />
+<rect x="752" y="178" width="6" height="6" fill="#ffd34d" />
+<rect x="758" y="178" width="6" height="6" fill="#ffd34d" />
+<rect x="764" y="178" width="6" height="6" fill="#ffd34d" />
+<rect x="770" y="178" width="6" height="6" fill="#ffd34d" />
+<rect x="776" y="178" width="6" height="6" fill="#ffd34d" />
+<rect x="746" y="184" width="6" height="6" fill="#ffd34d" />
+<rect x="752" y="184" width="6" height="6" fill="#ffd34d" />
+<rect x="764" y="184" width="6" height="6" fill="#ffd34d" />
+<rect x="770" y="184" width="6" height="6" fill="#ffd34d" />
+<rect x="776" y="184" width="6" height="6" fill="#ffd34d" />
+<rect x="740" y="190" width="6" height="6" fill="#ffd34d" />
+<rect x="746" y="190" width="6" height="6" fill="#ffd34d" />
+<rect x="752" y="190" width="6" height="6" fill="#ffd34d" />
+<rect x="758" y="190" width="6" height="6" fill="#ffd34d" />
+<rect x="764" y="190" width="6" height="6" fill="#ffd34d" />
+<rect x="770" y="190" width="6" height="6" fill="#ffd34d" />
+<rect x="776" y="190" width="6" height="6" fill="#ffd34d" />
+<rect x="740" y="196" width="6" height="6" fill="#ffd34d" />
+<rect x="746" y="196" width="6" height="6" fill="#ffd34d" />
+<rect x="752" y="196" width="6" height="6" fill="#ffd34d" />
+<rect x="758" y="196" width="6" height="6" fill="#ffd34d" />
+<rect x="764" y="196" width="6" height="6" fill="#ffd34d" />
+<rect x="770" y="196" width="6" height="6" fill="#ffd34d" />
+<rect x="776" y="196" width="6" height="6" fill="#ffd34d" />
+<rect x="782" y="196" width="6" height="6" fill="#ffd34d" />
+<rect x="746" y="202" width="6" height="6" fill="#ffd34d" />
+<rect x="752" y="202" width="6" height="6" fill="#ffd34d" />
+<rect x="758" y="202" width="6" height="6" fill="#ffd34d" />
+<rect x="764" y="202" width="6" height="6" fill="#ffd34d" />
+<rect x="770" y="202" width="6" height="6" fill="#ffd34d" />
+<rect x="776" y="202" width="6" height="6" fill="#ffd34d" />
+<rect x="782" y="202" width="6" height="6" fill="#ffd34d" />
+<rect x="752" y="208" width="6" height="6" fill="#ffd34d" />
+<rect x="758" y="208" width="6" height="6" fill="#ffd34d" />
+<rect x="770" y="208" width="6" height="6" fill="#ffd34d" />
+<rect x="782" y="208" width="6" height="6" fill="#ffd34d" />
+<rect x="746" y="214" width="6" height="6" fill="#ffd34d" />
+<rect x="752" y="214" width="6" height="6" fill="#ffd34d" />
+<rect x="770" y="214" width="6" height="6" fill="#ffd34d" />
+<text x="820" y="174" text-anchor="start" font-size="11" fill="#7f9cc7" letter-spacing="2" >SUCCÈS DÉBLOQUÉ</text>
+<text x="820" y="198" text-anchor="start" font-size="18" fill="#ffd34d" font-weight="bold" >BOSS VAINCU</text>
+<text x="820" y="220" text-anchor="start" font-size="14" fill="#d6ecff" >Hackathon AFI 2026 : agents IA</text>
+<text x="820" y="238" text-anchor="start" font-size="13" fill="#7f9cc7" >300 conversations de test sur 300</text>
+<text x="1334" y="174" text-anchor="end" font-size="13" fill="#5dffa0" font-weight="bold" >+100 XP</text>
+<rect x="48" y="272" width="640" height="104" fill="#0d2a5c" stroke="#ffd34d" stroke-width="3"/>
+<rect x="46" y="270" width="6" height="6" fill="#0a1631" />
+<rect x="684" y="270" width="6" height="6" fill="#0a1631" />
+<rect x="46" y="372" width="6" height="6" fill="#0a1631" />
+<rect x="684" y="372" width="6" height="6" fill="#0a1631" />
+<rect x="64" y="288" width="72" height="72" fill="#0a1631" stroke="#ffd34d" stroke-width="3"/>
+<rect x="76" y="300" width="6" height="6" fill="#ffd34d" />
+<rect x="82" y="300" width="6" height="6" fill="#ffd34d" />
+<rect x="88" y="300" width="6" height="6" fill="#ffd34d" />
+<rect x="94" y="300" width="6" height="6" fill="#ffd34d" />
+<rect x="100" y="300" width="6" height="6" fill="#ffd34d" />
+<rect x="106" y="300" width="6" height="6" fill="#ffd34d" />
+<rect x="112" y="300" width="6" height="6" fill="#ffd34d" />
+<rect x="118" y="300" width="6" height="6" fill="#ffd34d" />
+<rect x="76" y="306" width="6" height="6" fill="#ffd34d" />
+<rect x="88" y="306" width="6" height="6" fill="#ffd34d" />
+<rect x="94" y="306" width="6" height="6" fill="#ffd34d" />
+<rect x="100" y="306" width="6" height="6" fill="#ffd34d" />
+<rect x="106" y="306" width="6" height="6" fill="#ffd34d" />
+<rect x="118" y="306" width="6" height="6" fill="#ffd34d" />
+<rect x="76" y="312" width="6" height="6" fill="#ffd34d" />
+<rect x="88" y="312" width="6" height="6" fill="#ffd34d" />
+<rect x="94" y="312" width="6" height="6" fill="#ffd34d" />
+<rect x="100" y="312" width="6" height="6" fill="#ffd34d" />
+<rect x="106" y="312" width="6" height="6" fill="#ffd34d" />
+<rect x="118" y="312" width="6" height="6" fill="#ffd34d" />
+<rect x="82" y="318" width="6" height="6" fill="#ffd34d" />
+<rect x="88" y="318" width="6" height="6" fill="#ffd34d" />
+<rect x="94" y="318" width="6" height="6" fill="#ffd34d" />
+<rect x="100" y="318" width="6" height="6" fill="#ffd34d" />
+<rect x="106" y="318" width="6" height="6" fill="#ffd34d" />
+<rect x="112" y="318" width="6" height="6" fill="#ffd34d" />
+<rect x="88" y="324" width="6" height="6" fill="#ffd34d" />
+<rect x="94" y="324" width="6" height="6" fill="#ffd34d" />
+<rect x="100" y="324" width="6" height="6" fill="#ffd34d" />
+<rect x="106" y="324" width="6" height="6" fill="#ffd34d" />
+<rect x="94" y="330" width="6" height="6" fill="#ffd34d" />
+<rect x="100" y="330" width="6" height="6" fill="#ffd34d" />
+<rect x="88" y="336" width="6" height="6" fill="#ffd34d" />
+<rect x="94" y="336" width="6" height="6" fill="#ffd34d" />
+<rect x="100" y="336" width="6" height="6" fill="#ffd34d" />
+<rect x="106" y="336" width="6" height="6" fill="#ffd34d" />
+<rect x="82" y="342" width="6" height="6" fill="#ffd34d" />
+<rect x="88" y="342" width="6" height="6" fill="#ffd34d" />
+<rect x="94" y="342" width="6" height="6" fill="#ffd34d" />
+<rect x="100" y="342" width="6" height="6" fill="#ffd34d" />
+<rect x="106" y="342" width="6" height="6" fill="#ffd34d" />
+<rect x="112" y="342" width="6" height="6" fill="#ffd34d" />
+<text x="156" y="302" text-anchor="start" font-size="11" fill="#7f9cc7" letter-spacing="2" >SUCCÈS DÉBLOQUÉ</text>
+<text x="156" y="326" text-anchor="start" font-size="18" fill="#ffd34d" font-weight="bold" >1ER PRIX SME</text>
+<text x="156" y="348" text-anchor="start" font-size="14" fill="#d6ecff" >IHEC Impact</text>
+<text x="156" y="366" text-anchor="start" font-size="13" fill="#7f9cc7" >HEC Finance Academy</text>
+<text x="670" y="302" text-anchor="end" font-size="13" fill="#5dffa0" font-weight="bold" >+100 XP</text>
+<rect x="712" y="272" width="640" height="104" fill="#0d2a5c" stroke="#7fd4ff" stroke-width="3"/>
+<rect x="710" y="270" width="6" height="6" fill="#0a1631" />
+<rect x="1348" y="270" width="6" height="6" fill="#0a1631" />
+<rect x="710" y="372" width="6" height="6" fill="#0a1631" />
+<rect x="1348" y="372" width="6" height="6" fill="#0a1631" />
+<rect x="728" y="288" width="72" height="72" fill="#0a1631" stroke="#7fd4ff" stroke-width="3"/>
+<rect x="758" y="300" width="6" height="6" fill="#7fd4ff" />
+<rect x="764" y="300" width="6" height="6" fill="#7fd4ff" />
+<rect x="758" y="306" width="6" height="6" fill="#7fd4ff" />
+<rect x="764" y="306" width="6" height="6" fill="#7fd4ff" />
+<rect x="740" y="312" width="6" height="6" fill="#7fd4ff" />
+<rect x="746" y="312" width="6" height="6" fill="#7fd4ff" />
+<rect x="752" y="312" width="6" height="6" fill="#7fd4ff" />
+<rect x="758" y="312" width="6" height="6" fill="#7fd4ff" />
+<rect x="764" y="312" width="6" height="6" fill="#7fd4ff" />
+<rect x="770" y="312" width="6" height="6" fill="#7fd4ff" />
+<rect x="776" y="312" width="6" height="6" fill="#7fd4ff" />
+<rect x="782" y="312" width="6" height="6" fill="#7fd4ff" />
+<rect x="746" y="318" width="6" height="6" fill="#7fd4ff" />
+<rect x="752" y="318" width="6" height="6" fill="#7fd4ff" />
+<rect x="758" y="318" width="6" height="6" fill="#7fd4ff" />
+<rect x="764" y="318" width="6" height="6" fill="#7fd4ff" />
+<rect x="770" y="318" width="6" height="6" fill="#7fd4ff" />
+<rect x="776" y="318" width="6" height="6" fill="#7fd4ff" />
+<rect x="752" y="324" width="6" height="6" fill="#7fd4ff" />
+<rect x="758" y="324" width="6" height="6" fill="#7fd4ff" />
+<rect x="764" y="324" width="6" height="6" fill="#7fd4ff" />
+<rect x="770" y="324" width="6" height="6" fill="#7fd4ff" />
+<rect x="746" y="330" width="6" height="6" fill="#7fd4ff" />
+<rect x="752" y="330" width="6" height="6" fill="#7fd4ff" />
+<rect x="758" y="330" width="6" height="6" fill="#7fd4ff" />
+<rect x="764" y="330" width="6" height="6" fill="#7fd4ff" />
+<rect x="770" y="330" width="6" height="6" fill="#7fd4ff" />
+<rect x="776" y="330" width="6" height="6" fill="#7fd4ff" />
+<rect x="746" y="336" width="6" height="6" fill="#7fd4ff" />
+<rect x="752" y="336" width="6" height="6" fill="#7fd4ff" />
+<rect x="770" y="336" width="6" height="6" fill="#7fd4ff" />
+<rect x="776" y="336" width="6" height="6" fill="#7fd4ff" />
+<rect x="740" y="342" width="6" height="6" fill="#7fd4ff" />
+<rect x="782" y="342" width="6" height="6" fill="#7fd4ff" />
+<text x="820" y="302" text-anchor="start" font-size="11" fill="#7f9cc7" letter-spacing="2" >SUCCÈS DÉBLOQUÉ</text>
+<text x="820" y="326" text-anchor="start" font-size="18" fill="#7fd4ff" font-weight="bold" >MEMBRE DU SEMESTRE · IT</text>
+<text x="820" y="348" text-anchor="start" font-size="14" fill="#d6ecff" >HEC Finance Academy</text>
+<text x="820" y="366" text-anchor="start" font-size="13" fill="#7f9cc7" >Édition 2024</text>
+<text x="1334" y="302" text-anchor="end" font-size="13" fill="#5dffa0" font-weight="bold" >+100 XP</text>
+<rect x="48" y="400" width="640" height="104" fill="#0d2a5c" stroke="#7fd4ff" stroke-width="3"/>
+<rect x="46" y="398" width="6" height="6" fill="#0a1631" />
+<rect x="684" y="398" width="6" height="6" fill="#0a1631" />
+<rect x="46" y="500" width="6" height="6" fill="#0a1631" />
+<rect x="684" y="500" width="6" height="6" fill="#0a1631" />
+<rect x="64" y="416" width="72" height="72" fill="#0a1631" stroke="#7fd4ff" stroke-width="3"/>
+<rect x="94" y="428" width="6" height="6" fill="#7fd4ff" />
+<rect x="100" y="428" width="6" height="6" fill="#7fd4ff" />
+<rect x="94" y="434" width="6" height="6" fill="#7fd4ff" />
+<rect x="100" y="434" width="6" height="6" fill="#7fd4ff" />
+<rect x="76" y="440" width="6" height="6" fill="#7fd4ff" />
+<rect x="82" y="440" width="6" height="6" fill="#7fd4ff" />
+<rect x="88" y="440" width="6" height="6" fill="#7fd4ff" />
+<rect x="94" y="440" width="6" height="6" fill="#7fd4ff" />
+<rect x="100" y="440" width="6" height="6" fill="#7fd4ff" />
+<rect x="106" y="440" width="6" height="6" fill="#7fd4ff" />
+<rect x="112" y="440" width="6" height="6" fill="#7fd4ff" />
+<rect x="118" y="440" width="6" height="6" fill="#7fd4ff" />
+<rect x="82" y="446" width="6" height="6" fill="#7fd4ff" />
+<rect x="88" y="446" width="6" height="6" fill="#7fd4ff" />
+<rect x="94" y="446" width="6" height="6" fill="#7fd4ff" />
+<rect x="100" y="446" width="6" height="6" fill="#7fd4ff" />
+<rect x="106" y="446" width="6" height="6" fill="#7fd4ff" />
+<rect x="112" y="446" width="6" height="6" fill="#7fd4ff" />
+<rect x="88" y="452" width="6" height="6" fill="#7fd4ff" />
+<rect x="94" y="452" width="6" height="6" fill="#7fd4ff" />
+<rect x="100" y="452" width="6" height="6" fill="#7fd4ff" />
+<rect x="106" y="452" width="6" height="6" fill="#7fd4ff" />
+<rect x="82" y="458" width="6" height="6" fill="#7fd4ff" />
+<rect x="88" y="458" width="6" height="6" fill="#7fd4ff" />
+<rect x="94" y="458" width="6" height="6" fill="#7fd4ff" />
+<rect x="100" y="458" width="6" height="6" fill="#7fd4ff" />
+<rect x="106" y="458" width="6" height="6" fill="#7fd4ff" />
+<rect x="112" y="458" width="6" height="6" fill="#7fd4ff" />
+<rect x="82" y="464" width="6" height="6" fill="#7fd4ff" />
+<rect x="88" y="464" width="6" height="6" fill="#7fd4ff" />
+<rect x="106" y="464" width="6" height="6" fill="#7fd4ff" />
+<rect x="112" y="464" width="6" height="6" fill="#7fd4ff" />
+<rect x="76" y="470" width="6" height="6" fill="#7fd4ff" />
+<rect x="118" y="470" width="6" height="6" fill="#7fd4ff" />
+<text x="156" y="430" text-anchor="start" font-size="11" fill="#7f9cc7" letter-spacing="2" >SUCCÈS DÉBLOQUÉ</text>
+<text x="156" y="454" text-anchor="start" font-size="18" fill="#7fd4ff" font-weight="bold" >MEMBRE DU SEMESTRE · SPONSORING</text>
+<text x="156" y="476" text-anchor="start" font-size="14" fill="#d6ecff" >HEC Finance Academy</text>
+<text x="156" y="494" text-anchor="start" font-size="13" fill="#7f9cc7" >Édition 2025</text>
+<text x="670" y="430" text-anchor="end" font-size="13" fill="#5dffa0" font-weight="bold" >+100 XP</text>
+<rect x="712" y="400" width="640" height="104" fill="#0d2a5c" stroke="#7fd4ff" stroke-width="3"/>
+<rect x="710" y="398" width="6" height="6" fill="#0a1631" />
+<rect x="1348" y="398" width="6" height="6" fill="#0a1631" />
+<rect x="710" y="500" width="6" height="6" fill="#0a1631" />
+<rect x="1348" y="500" width="6" height="6" fill="#0a1631" />
+<rect x="728" y="416" width="72" height="72" fill="#0a1631" stroke="#7fd4ff" stroke-width="3"/>
+<rect x="746" y="428" width="6" height="6" fill="#7fd4ff" />
+<rect x="752" y="428" width="6" height="6" fill="#7fd4ff" />
+<rect x="758" y="428" width="6" height="6" fill="#7fd4ff" />
+<rect x="764" y="428" width="6" height="6" fill="#7fd4ff" />
+<rect x="770" y="428" width="6" height="6" fill="#7fd4ff" />
+<rect x="776" y="428" width="6" height="6" fill="#7fd4ff" />
+<rect x="740" y="434" width="6" height="6" fill="#7fd4ff" />
+<rect x="782" y="434" width="6" height="6" fill="#7fd4ff" />
+<rect x="746" y="440" width="6" height="6" fill="#7fd4ff" />
+<rect x="758" y="440" width="6" height="6" fill="#7fd4ff" />
+<rect x="764" y="440" width="6" height="6" fill="#7fd4ff" />
+<rect x="776" y="440" width="6" height="6" fill="#7fd4ff" />
+<rect x="746" y="446" width="6" height="6" fill="#7fd4ff" />
+<rect x="776" y="446" width="6" height="6" fill="#7fd4ff" />
+<rect x="746" y="452" width="6" height="6" fill="#7fd4ff" />
+<rect x="758" y="452" width="6" height="6" fill="#7fd4ff" />
+<rect x="764" y="452" width="6" height="6" fill="#7fd4ff" />
+<rect x="770" y="452" width="6" height="6" fill="#7fd4ff" />
+<rect x="746" y="458" width="6" height="6" fill="#7fd4ff" />
+<rect x="776" y="458" width="6" height="6" fill="#7fd4ff" />
+<rect x="740" y="464" width="6" height="6" fill="#7fd4ff" />
+<rect x="782" y="464" width="6" height="6" fill="#7fd4ff" />
+<rect x="746" y="470" width="6" height="6" fill="#7fd4ff" />
+<rect x="752" y="470" width="6" height="6" fill="#7fd4ff" />
+<rect x="758" y="470" width="6" height="6" fill="#7fd4ff" />
+<rect x="764" y="470" width="6" height="6" fill="#7fd4ff" />
+<rect x="770" y="470" width="6" height="6" fill="#7fd4ff" />
+<rect x="776" y="470" width="6" height="6" fill="#7fd4ff" />
+<text x="820" y="430" text-anchor="start" font-size="11" fill="#7f9cc7" letter-spacing="2" >SUCCÈS DÉBLOQUÉ</text>
+<text x="820" y="454" text-anchor="start" font-size="18" fill="#7fd4ff" font-weight="bold" >COLLECTIONNEUR x3</text>
+<text x="820" y="476" text-anchor="start" font-size="14" fill="#d6ecff" >Certifications 365 Data Science</text>
+<text x="820" y="494" text-anchor="start" font-size="13" fill="#7f9cc7" >AWS AI Deploy · AI Agents · Adv. SQL</text>
+<text x="1334" y="430" text-anchor="end" font-size="13" fill="#5dffa0" font-weight="bold" >+100 XP</text>
+</svg>

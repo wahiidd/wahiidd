@@ -1,0 +1,338 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 690" width="1400" height="690" shape-rendering="crispEdges" font-family="'Courier New', Courier, monospace">
+<rect width="1400" height="690" fill="#0a1631"/>
+<defs><pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#11244c" stroke-width="1"/></pattern></defs><rect width="1400" height="690" fill="url(#g)"/>
+<rect x="8" y="8" width="1384" height="4" fill="#2f8cff" />
+<rect x="8" y="678" width="1384" height="4" fill="#2f8cff" />
+<rect x="8" y="8" width="4" height="674" fill="#2f8cff" />
+<rect x="1388" y="8" width="4" height="674" fill="#2f8cff" />
+<rect x="16" y="16" width="12" height="4" fill="#7fd4ff" />
+<rect x="16" y="16" width="4" height="12" fill="#7fd4ff" />
+<rect x="1372" y="16" width="12" height="4" fill="#7fd4ff" />
+<rect x="1380" y="16" width="4" height="12" fill="#7fd4ff" />
+<rect x="16" y="662" width="12" height="4" fill="#7fd4ff" />
+<rect x="16" y="662" width="4" height="12" fill="#7fd4ff" />
+<rect x="1372" y="662" width="12" height="4" fill="#7fd4ff" />
+<rect x="1380" y="662" width="4" height="12" fill="#7fd4ff" />
+<text x="700" y="58" text-anchor="middle" font-size="28" fill="#d6ecff" font-weight="bold" letter-spacing="4" >DONJONS BIG DATA</text>
+<text x="700" y="88" text-anchor="middle" font-size="15" fill="#7f9cc7" letter-spacing="2" >▶ ZONE AVANCÉE · 6 DONJONS EXPLORÉS</text>
+<rect x="880" y="668" width="4" height="4" fill="#7fd4ff" opacity="0.8"><animate attributeName="opacity" values="0.8;.1;0.8" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="464" y="668" width="4" height="4" fill="#7fd4ff" opacity="0.8"><animate attributeName="opacity" values="0.8;.1;0.8" dur="3s" repeatCount="indefinite"/></rect>
+<rect x="28" y="660" width="4" height="4" fill="#7fd4ff" opacity="0.5"><animate attributeName="opacity" values="0.5;.1;0.5" dur="5s" repeatCount="indefinite"/></rect>
+<rect x="320" y="664" width="4" height="4" fill="#7fd4ff" opacity="0.3"><animate attributeName="opacity" values="0.3;.1;0.3" dur="2s" repeatCount="indefinite"/></rect>
+<rect x="856" y="668" width="4" height="4" fill="#7fd4ff" opacity="0.3"><animate attributeName="opacity" values="0.3;.1;0.3" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="260" y="664" width="4" height="4" fill="#7fd4ff" opacity="0.3"><animate attributeName="opacity" values="0.3;.1;0.3" dur="3s" repeatCount="indefinite"/></rect>
+<rect x="276" y="660" width="4" height="4" fill="#7fd4ff" opacity="0.5"><animate attributeName="opacity" values="0.5;.1;0.5" dur="3s" repeatCount="indefinite"/></rect>
+<rect x="844" y="668" width="4" height="4" fill="#7fd4ff" opacity="0.3"><animate attributeName="opacity" values="0.3;.1;0.3" dur="3s" repeatCount="indefinite"/></rect>
+<rect x="984" y="664" width="4" height="4" fill="#7fd4ff" opacity="0.3"><animate attributeName="opacity" values="0.3;.1;0.3" dur="3s" repeatCount="indefinite"/></rect>
+<rect x="1368" y="660" width="4" height="4" fill="#7fd4ff" opacity="0.3"><animate attributeName="opacity" values="0.3;.1;0.3" dur="5s" repeatCount="indefinite"/></rect>
+<rect x="40" y="116" width="424" height="256" fill="#0d2a5c" stroke="#2f8cff" stroke-width="3"/>
+<rect x="38" y="114" width="6" height="6" fill="#0a1631" />
+<rect x="460" y="114" width="6" height="6" fill="#0a1631" />
+<rect x="38" y="368" width="6" height="6" fill="#0a1631" />
+<rect x="460" y="368" width="6" height="6" fill="#0a1631" />
+<rect x="56" y="132" width="48" height="48" fill="#0a1631" stroke="#7fd4ff" stroke-width="2"/>
+<rect x="76" y="140" width="4" height="4" fill="#7fd4ff" />
+<rect x="80" y="140" width="4" height="4" fill="#7fd4ff" />
+<rect x="68" y="144" width="4" height="4" fill="#7fd4ff" />
+<rect x="72" y="144" width="4" height="4" fill="#7fd4ff" />
+<rect x="76" y="144" width="4" height="4" fill="#7fd4ff" />
+<rect x="80" y="144" width="4" height="4" fill="#7fd4ff" />
+<rect x="84" y="144" width="4" height="4" fill="#7fd4ff" />
+<rect x="88" y="144" width="4" height="4" fill="#7fd4ff" />
+<rect x="68" y="148" width="4" height="4" fill="#7fd4ff" />
+<rect x="72" y="148" width="4" height="4" fill="#7fd4ff" />
+<rect x="84" y="148" width="4" height="4" fill="#7fd4ff" />
+<rect x="88" y="148" width="4" height="4" fill="#7fd4ff" />
+<rect x="64" y="152" width="4" height="4" fill="#7fd4ff" />
+<rect x="68" y="152" width="4" height="4" fill="#7fd4ff" />
+<rect x="88" y="152" width="4" height="4" fill="#7fd4ff" />
+<rect x="92" y="152" width="4" height="4" fill="#7fd4ff" />
+<rect x="64" y="156" width="4" height="4" fill="#7fd4ff" />
+<rect x="68" y="156" width="4" height="4" fill="#7fd4ff" />
+<rect x="88" y="156" width="4" height="4" fill="#7fd4ff" />
+<rect x="92" y="156" width="4" height="4" fill="#7fd4ff" />
+<rect x="68" y="160" width="4" height="4" fill="#7fd4ff" />
+<rect x="72" y="160" width="4" height="4" fill="#7fd4ff" />
+<rect x="84" y="160" width="4" height="4" fill="#7fd4ff" />
+<rect x="88" y="160" width="4" height="4" fill="#7fd4ff" />
+<rect x="68" y="164" width="4" height="4" fill="#7fd4ff" />
+<rect x="72" y="164" width="4" height="4" fill="#7fd4ff" />
+<rect x="76" y="164" width="4" height="4" fill="#7fd4ff" />
+<rect x="80" y="164" width="4" height="4" fill="#7fd4ff" />
+<rect x="84" y="164" width="4" height="4" fill="#7fd4ff" />
+<rect x="88" y="164" width="4" height="4" fill="#7fd4ff" />
+<rect x="76" y="168" width="4" height="4" fill="#7fd4ff" />
+<rect x="80" y="168" width="4" height="4" fill="#7fd4ff" />
+<text x="118" y="152" text-anchor="start" font-size="17" fill="#d6ecff" font-weight="bold" >DÉTECTION D'ANOMALIES</text>
+<text x="118" y="174" text-anchor="start" font-size="12" fill="#7fd4ff" font-weight="bold" letter-spacing="1" >CLOUDERA · LOGS WEB</text>
+<text x="60" y="208" text-anchor="start" font-size="13" fill="#d6ecff" >Pipeline Big Data qui détecte les anomalies</text>
+<text x="60" y="226" text-anchor="start" font-size="13" fill="#d6ecff" >(erreurs HTTP, comportements suspects) dans des</text>
+<text x="60" y="244" text-anchor="start" font-size="13" fill="#d6ecff" >logs Apache : ingestion avec Flume, analyse</text>
+<text x="60" y="262" text-anchor="start" font-size="13" fill="#d6ecff" >avec Pig et Hive, export vers MySQL avec Sqoop,</text>
+<text x="60" y="280" text-anchor="start" font-size="13" fill="#d6ecff" >visualisation dans Power BI.</text>
+<rect x="60" y="322" width="384" height="2" fill="#2f8cff" opacity=".6"/>
+<text x="60" y="346" text-anchor="start" font-size="12.5" fill="#7f9cc7" >⚙ Flume · Pig · Hive · Sqoop · MySQL · Power BI</text>
+<text x="444" y="152" text-anchor="end" font-size="16" fill="#5dffa0" font-weight="bold" >✓</text>
+<rect x="488" y="116" width="424" height="256" fill="#0d2a5c" stroke="#2f8cff" stroke-width="3"/>
+<rect x="486" y="114" width="6" height="6" fill="#0a1631" />
+<rect x="908" y="114" width="6" height="6" fill="#0a1631" />
+<rect x="486" y="368" width="6" height="6" fill="#0a1631" />
+<rect x="908" y="368" width="6" height="6" fill="#0a1631" />
+<rect x="504" y="132" width="48" height="48" fill="#0a1631" stroke="#7fd4ff" stroke-width="2"/>
+<rect x="512" y="140" width="4" height="4" fill="#7fd4ff" />
+<rect x="512" y="144" width="4" height="4" fill="#7fd4ff" />
+<rect x="536" y="144" width="4" height="4" fill="#7fd4ff" />
+<rect x="540" y="144" width="4" height="4" fill="#7fd4ff" />
+<rect x="512" y="148" width="4" height="4" fill="#7fd4ff" />
+<rect x="536" y="148" width="4" height="4" fill="#7fd4ff" />
+<rect x="540" y="148" width="4" height="4" fill="#7fd4ff" />
+<rect x="512" y="152" width="4" height="4" fill="#7fd4ff" />
+<rect x="524" y="152" width="4" height="4" fill="#7fd4ff" />
+<rect x="528" y="152" width="4" height="4" fill="#7fd4ff" />
+<rect x="536" y="152" width="4" height="4" fill="#7fd4ff" />
+<rect x="540" y="152" width="4" height="4" fill="#7fd4ff" />
+<rect x="512" y="156" width="4" height="4" fill="#7fd4ff" />
+<rect x="524" y="156" width="4" height="4" fill="#7fd4ff" />
+<rect x="528" y="156" width="4" height="4" fill="#7fd4ff" />
+<rect x="536" y="156" width="4" height="4" fill="#7fd4ff" />
+<rect x="540" y="156" width="4" height="4" fill="#7fd4ff" />
+<rect x="512" y="160" width="4" height="4" fill="#7fd4ff" />
+<rect x="516" y="160" width="4" height="4" fill="#7fd4ff" />
+<rect x="524" y="160" width="4" height="4" fill="#7fd4ff" />
+<rect x="528" y="160" width="4" height="4" fill="#7fd4ff" />
+<rect x="536" y="160" width="4" height="4" fill="#7fd4ff" />
+<rect x="540" y="160" width="4" height="4" fill="#7fd4ff" />
+<rect x="512" y="164" width="4" height="4" fill="#7fd4ff" />
+<rect x="516" y="164" width="4" height="4" fill="#7fd4ff" />
+<rect x="524" y="164" width="4" height="4" fill="#7fd4ff" />
+<rect x="528" y="164" width="4" height="4" fill="#7fd4ff" />
+<rect x="536" y="164" width="4" height="4" fill="#7fd4ff" />
+<rect x="540" y="164" width="4" height="4" fill="#7fd4ff" />
+<rect x="512" y="168" width="4" height="4" fill="#7fd4ff" />
+<rect x="516" y="168" width="4" height="4" fill="#7fd4ff" />
+<rect x="520" y="168" width="4" height="4" fill="#7fd4ff" />
+<rect x="524" y="168" width="4" height="4" fill="#7fd4ff" />
+<rect x="528" y="168" width="4" height="4" fill="#7fd4ff" />
+<rect x="532" y="168" width="4" height="4" fill="#7fd4ff" />
+<rect x="536" y="168" width="4" height="4" fill="#7fd4ff" />
+<rect x="540" y="168" width="4" height="4" fill="#7fd4ff" />
+<text x="566" y="152" text-anchor="start" font-size="17" fill="#d6ecff" font-weight="bold" >OPTIMISATION MARKETING</text>
+<text x="566" y="174" text-anchor="start" font-size="12" fill="#7fd4ff" font-weight="bold" letter-spacing="1" >STACK ELK</text>
+<text x="508" y="208" text-anchor="start" font-size="13" fill="#d6ecff" >Analyse de logs Nginx collectés par Filebeat</text>
+<text x="508" y="226" text-anchor="start" font-size="13" fill="#d6ecff" >avec Elasticsearch, Logstash et Kibana.</text>
+<text x="508" y="244" text-anchor="start" font-size="13" fill="#d6ecff" >Enrichissement et scoring en Python/Flask,</text>
+<text x="508" y="262" text-anchor="start" font-size="13" fill="#d6ecff" >interface ReactJS pour suivre les KPI, détecter</text>
+<text x="508" y="280" text-anchor="start" font-size="13" fill="#d6ecff" >les anomalies et piloter le marketing.</text>
+<rect x="508" y="322" width="384" height="2" fill="#2f8cff" opacity=".6"/>
+<text x="508" y="346" text-anchor="start" font-size="12.5" fill="#7f9cc7" >⚙ Elasticsearch · Logstash · Kibana · Flask · React</text>
+<text x="892" y="152" text-anchor="end" font-size="16" fill="#5dffa0" font-weight="bold" >✓</text>
+<rect x="936" y="116" width="424" height="256" fill="#0d2a5c" stroke="#2f8cff" stroke-width="3"/>
+<rect x="934" y="114" width="6" height="6" fill="#0a1631" />
+<rect x="1356" y="114" width="6" height="6" fill="#0a1631" />
+<rect x="934" y="368" width="6" height="6" fill="#0a1631" />
+<rect x="1356" y="368" width="6" height="6" fill="#0a1631" />
+<rect x="952" y="132" width="48" height="48" fill="#0a1631" stroke="#7fd4ff" stroke-width="2"/>
+<rect x="960" y="140" width="4" height="4" fill="#7fd4ff" />
+<rect x="968" y="140" width="4" height="4" fill="#7fd4ff" />
+<rect x="980" y="140" width="4" height="4" fill="#7fd4ff" />
+<rect x="988" y="140" width="4" height="4" fill="#7fd4ff" />
+<rect x="960" y="144" width="4" height="4" fill="#7fd4ff" />
+<rect x="964" y="144" width="4" height="4" fill="#7fd4ff" />
+<rect x="968" y="144" width="4" height="4" fill="#7fd4ff" />
+<rect x="980" y="144" width="4" height="4" fill="#7fd4ff" />
+<rect x="984" y="144" width="4" height="4" fill="#7fd4ff" />
+<rect x="988" y="144" width="4" height="4" fill="#7fd4ff" />
+<rect x="960" y="148" width="4" height="4" fill="#7fd4ff" />
+<rect x="964" y="148" width="4" height="4" fill="#7fd4ff" />
+<rect x="968" y="148" width="4" height="4" fill="#7fd4ff" />
+<rect x="972" y="148" width="4" height="4" fill="#7fd4ff" />
+<rect x="976" y="148" width="4" height="4" fill="#7fd4ff" />
+<rect x="980" y="148" width="4" height="4" fill="#7fd4ff" />
+<rect x="984" y="148" width="4" height="4" fill="#7fd4ff" />
+<rect x="988" y="148" width="4" height="4" fill="#7fd4ff" />
+<rect x="964" y="152" width="4" height="4" fill="#7fd4ff" />
+<rect x="968" y="152" width="4" height="4" fill="#7fd4ff" />
+<rect x="972" y="152" width="4" height="4" fill="#7fd4ff" />
+<rect x="976" y="152" width="4" height="4" fill="#7fd4ff" />
+<rect x="980" y="152" width="4" height="4" fill="#7fd4ff" />
+<rect x="984" y="152" width="4" height="4" fill="#7fd4ff" />
+<rect x="964" y="156" width="4" height="4" fill="#7fd4ff" />
+<rect x="968" y="156" width="4" height="4" fill="#7fd4ff" />
+<rect x="980" y="156" width="4" height="4" fill="#7fd4ff" />
+<rect x="984" y="156" width="4" height="4" fill="#7fd4ff" />
+<rect x="964" y="160" width="4" height="4" fill="#7fd4ff" />
+<rect x="968" y="160" width="4" height="4" fill="#7fd4ff" />
+<rect x="980" y="160" width="4" height="4" fill="#7fd4ff" />
+<rect x="984" y="160" width="4" height="4" fill="#7fd4ff" />
+<rect x="964" y="164" width="4" height="4" fill="#7fd4ff" />
+<rect x="984" y="164" width="4" height="4" fill="#7fd4ff" />
+<rect x="964" y="168" width="4" height="4" fill="#7fd4ff" />
+<rect x="984" y="168" width="4" height="4" fill="#7fd4ff" />
+<text x="1014" y="152" text-anchor="start" font-size="17" fill="#d6ecff" font-weight="bold" >CLUSTER HADOOP</text>
+<text x="1014" y="174" text-anchor="start" font-size="12" fill="#7fd4ff" font-weight="bold" letter-spacing="1" >TRAITEMENTS MASSIFS</text>
+<text x="956" y="208" text-anchor="start" font-size="13" fill="#d6ecff" >Environnement distribué Hadoop pour des</text>
+<text x="956" y="226" text-anchor="start" font-size="13" fill="#d6ecff" >traitements massifs avec HDFS, YARN et</text>
+<text x="956" y="244" text-anchor="start" font-size="13" fill="#d6ecff" >MapReduce. Cluster installé sous Ubuntu avec</text>
+<text x="956" y="262" text-anchor="start" font-size="13" fill="#d6ecff" >VirtualBox et testé avec des programmes Java</text>
+<text x="956" y="280" text-anchor="start" font-size="13" fill="#d6ecff" >pour évaluer les performances.</text>
+<rect x="956" y="322" width="384" height="2" fill="#2f8cff" opacity=".6"/>
+<text x="956" y="346" text-anchor="start" font-size="12.5" fill="#7f9cc7" >⚙ HDFS · YARN · MapReduce · Java · Ubuntu</text>
+<text x="1340" y="152" text-anchor="end" font-size="16" fill="#5dffa0" font-weight="bold" >✓</text>
+<rect x="40" y="396" width="424" height="256" fill="#0d2a5c" stroke="#2f8cff" stroke-width="3"/>
+<rect x="38" y="394" width="6" height="6" fill="#0a1631" />
+<rect x="460" y="394" width="6" height="6" fill="#0a1631" />
+<rect x="38" y="648" width="6" height="6" fill="#0a1631" />
+<rect x="460" y="648" width="6" height="6" fill="#0a1631" />
+<rect x="56" y="412" width="48" height="48" fill="#0a1631" stroke="#7fd4ff" stroke-width="2"/>
+<rect x="64" y="420" width="4" height="4" fill="#7fd4ff" />
+<rect x="68" y="420" width="4" height="4" fill="#7fd4ff" />
+<rect x="72" y="420" width="4" height="4" fill="#7fd4ff" />
+<rect x="76" y="420" width="4" height="4" fill="#7fd4ff" />
+<rect x="80" y="420" width="4" height="4" fill="#7fd4ff" />
+<rect x="84" y="420" width="4" height="4" fill="#7fd4ff" />
+<rect x="88" y="420" width="4" height="4" fill="#7fd4ff" />
+<rect x="92" y="420" width="4" height="4" fill="#7fd4ff" />
+<rect x="64" y="424" width="4" height="4" fill="#7fd4ff" />
+<rect x="72" y="424" width="4" height="4" fill="#7fd4ff" />
+<rect x="76" y="424" width="4" height="4" fill="#7fd4ff" />
+<rect x="80" y="424" width="4" height="4" fill="#7fd4ff" />
+<rect x="84" y="424" width="4" height="4" fill="#7fd4ff" />
+<rect x="92" y="424" width="4" height="4" fill="#7fd4ff" />
+<rect x="64" y="428" width="4" height="4" fill="#7fd4ff" />
+<rect x="72" y="428" width="4" height="4" fill="#7fd4ff" />
+<rect x="76" y="428" width="4" height="4" fill="#7fd4ff" />
+<rect x="80" y="428" width="4" height="4" fill="#7fd4ff" />
+<rect x="84" y="428" width="4" height="4" fill="#7fd4ff" />
+<rect x="92" y="428" width="4" height="4" fill="#7fd4ff" />
+<rect x="64" y="432" width="4" height="4" fill="#7fd4ff" />
+<rect x="92" y="432" width="4" height="4" fill="#7fd4ff" />
+<rect x="64" y="436" width="4" height="4" fill="#7fd4ff" />
+<rect x="72" y="436" width="4" height="4" fill="#7fd4ff" />
+<rect x="76" y="436" width="4" height="4" fill="#7fd4ff" />
+<rect x="80" y="436" width="4" height="4" fill="#7fd4ff" />
+<rect x="84" y="436" width="4" height="4" fill="#7fd4ff" />
+<rect x="92" y="436" width="4" height="4" fill="#7fd4ff" />
+<rect x="68" y="440" width="4" height="4" fill="#7fd4ff" />
+<rect x="76" y="440" width="4" height="4" fill="#7fd4ff" />
+<rect x="80" y="440" width="4" height="4" fill="#7fd4ff" />
+<rect x="88" y="440" width="4" height="4" fill="#7fd4ff" />
+<rect x="72" y="444" width="4" height="4" fill="#7fd4ff" />
+<rect x="84" y="444" width="4" height="4" fill="#7fd4ff" />
+<rect x="76" y="448" width="4" height="4" fill="#7fd4ff" />
+<rect x="80" y="448" width="4" height="4" fill="#7fd4ff" />
+<text x="118" y="432" text-anchor="start" font-size="17" fill="#d6ecff" font-weight="bold" >CLUSTER MONGODB</text>
+<text x="118" y="454" text-anchor="start" font-size="12" fill="#7fd4ff" font-weight="bold" letter-spacing="1" >SHARDING &amp; RÉPLICATION</text>
+<text x="60" y="488" text-anchor="start" font-size="13" fill="#d6ecff" >Architecture MongoDB distribuée pour gérer de</text>
+<text x="60" y="506" text-anchor="start" font-size="13" fill="#d6ecff" >grands volumes : sharding, réplication, rôles</text>
+<text x="60" y="524" text-anchor="start" font-size="13" fill="#d6ecff" >utilisateurs, et configuration des Config</text>
+<text x="60" y="542" text-anchor="start" font-size="13" fill="#d6ecff" >Servers, Shards et Mongos pour la scalabilité</text>
+<text x="60" y="560" text-anchor="start" font-size="13" fill="#d6ecff" >et la tolérance aux pannes.</text>
+<rect x="60" y="602" width="384" height="2" fill="#2f8cff" opacity=".6"/>
+<text x="60" y="626" text-anchor="start" font-size="12.5" fill="#7f9cc7" >⚙ MongoDB · Sharding · Replica sets · Mongos</text>
+<text x="444" y="432" text-anchor="end" font-size="16" fill="#5dffa0" font-weight="bold" >✓</text>
+<rect x="488" y="396" width="424" height="256" fill="#0d2a5c" stroke="#2f8cff" stroke-width="3"/>
+<rect x="486" y="394" width="6" height="6" fill="#0a1631" />
+<rect x="908" y="394" width="6" height="6" fill="#0a1631" />
+<rect x="486" y="648" width="6" height="6" fill="#0a1631" />
+<rect x="908" y="648" width="6" height="6" fill="#0a1631" />
+<rect x="504" y="412" width="48" height="48" fill="#0a1631" stroke="#7fd4ff" stroke-width="2"/>
+<rect x="520" y="420" width="4" height="4" fill="#7fd4ff" />
+<rect x="524" y="420" width="4" height="4" fill="#7fd4ff" />
+<rect x="528" y="420" width="4" height="4" fill="#7fd4ff" />
+<rect x="532" y="420" width="4" height="4" fill="#7fd4ff" />
+<rect x="524" y="424" width="4" height="4" fill="#7fd4ff" />
+<rect x="528" y="424" width="4" height="4" fill="#7fd4ff" />
+<rect x="524" y="428" width="4" height="4" fill="#7fd4ff" />
+<rect x="528" y="428" width="4" height="4" fill="#7fd4ff" />
+<rect x="520" y="432" width="4" height="4" fill="#7fd4ff" />
+<rect x="524" y="432" width="4" height="4" fill="#7fd4ff" />
+<rect x="528" y="432" width="4" height="4" fill="#7fd4ff" />
+<rect x="532" y="432" width="4" height="4" fill="#7fd4ff" />
+<rect x="516" y="436" width="4" height="4" fill="#7fd4ff" />
+<rect x="520" y="436" width="4" height="4" fill="#7fd4ff" />
+<rect x="524" y="436" width="4" height="4" fill="#7fd4ff" />
+<rect x="528" y="436" width="4" height="4" fill="#7fd4ff" />
+<rect x="532" y="436" width="4" height="4" fill="#7fd4ff" />
+<rect x="536" y="436" width="4" height="4" fill="#7fd4ff" />
+<rect x="512" y="440" width="4" height="4" fill="#7fd4ff" />
+<rect x="516" y="440" width="4" height="4" fill="#7fd4ff" />
+<rect x="520" y="440" width="4" height="4" fill="#7fd4ff" />
+<rect x="524" y="440" width="4" height="4" fill="#7fd4ff" />
+<rect x="528" y="440" width="4" height="4" fill="#7fd4ff" />
+<rect x="532" y="440" width="4" height="4" fill="#7fd4ff" />
+<rect x="536" y="440" width="4" height="4" fill="#7fd4ff" />
+<rect x="540" y="440" width="4" height="4" fill="#7fd4ff" />
+<rect x="512" y="444" width="4" height="4" fill="#7fd4ff" />
+<rect x="516" y="444" width="4" height="4" fill="#7fd4ff" />
+<rect x="520" y="444" width="4" height="4" fill="#7fd4ff" />
+<rect x="524" y="444" width="4" height="4" fill="#7fd4ff" />
+<rect x="528" y="444" width="4" height="4" fill="#7fd4ff" />
+<rect x="532" y="444" width="4" height="4" fill="#7fd4ff" />
+<rect x="536" y="444" width="4" height="4" fill="#7fd4ff" />
+<rect x="540" y="444" width="4" height="4" fill="#7fd4ff" />
+<rect x="516" y="448" width="4" height="4" fill="#7fd4ff" />
+<rect x="520" y="448" width="4" height="4" fill="#7fd4ff" />
+<rect x="524" y="448" width="4" height="4" fill="#7fd4ff" />
+<rect x="528" y="448" width="4" height="4" fill="#7fd4ff" />
+<rect x="532" y="448" width="4" height="4" fill="#7fd4ff" />
+<rect x="536" y="448" width="4" height="4" fill="#7fd4ff" />
+<text x="566" y="432" text-anchor="start" font-size="17" fill="#d6ecff" font-weight="bold" >ARCHITECTURE BIG DATA</text>
+<text x="566" y="454" text-anchor="start" font-size="12" fill="#7fd4ff" font-weight="bold" letter-spacing="1" >DOCKER SWARM</text>
+<text x="508" y="488" text-anchor="start" font-size="13" fill="#d6ecff" >Architecture distribuée sous Docker Swarm</text>
+<text x="508" y="506" text-anchor="start" font-size="13" fill="#d6ecff" >intégrant Hadoop et Spark, déployée avec</text>
+<text x="508" y="524" text-anchor="start" font-size="13" fill="#d6ecff" >Vagrant et docker-compose. Déploiement</text>
+<text x="508" y="542" text-anchor="start" font-size="13" fill="#d6ecff" >automatisé d'un cluster Big Data et pipelines</text>
+<text x="508" y="560" text-anchor="start" font-size="13" fill="#d6ecff" >de traitement distribués.</text>
+<rect x="508" y="602" width="384" height="2" fill="#2f8cff" opacity=".6"/>
+<text x="508" y="626" text-anchor="start" font-size="12.5" fill="#7f9cc7" >⚙ Docker Swarm · Hadoop · Spark · Vagrant</text>
+<text x="892" y="432" text-anchor="end" font-size="16" fill="#5dffa0" font-weight="bold" >✓</text>
+<rect x="936" y="396" width="424" height="256" fill="#0d2a5c" stroke="#2f8cff" stroke-width="3"/>
+<rect x="934" y="394" width="6" height="6" fill="#0a1631" />
+<rect x="1356" y="394" width="6" height="6" fill="#0a1631" />
+<rect x="934" y="648" width="6" height="6" fill="#0a1631" />
+<rect x="1356" y="648" width="6" height="6" fill="#0a1631" />
+<rect x="952" y="412" width="48" height="48" fill="#0a1631" stroke="#7fd4ff" stroke-width="2"/>
+<rect x="972" y="420" width="4" height="4" fill="#7fd4ff" />
+<rect x="976" y="420" width="4" height="4" fill="#7fd4ff" />
+<rect x="972" y="424" width="4" height="4" fill="#7fd4ff" />
+<rect x="976" y="424" width="4" height="4" fill="#7fd4ff" />
+<rect x="960" y="428" width="4" height="4" fill="#7fd4ff" />
+<rect x="964" y="428" width="4" height="4" fill="#7fd4ff" />
+<rect x="968" y="428" width="4" height="4" fill="#7fd4ff" />
+<rect x="972" y="428" width="4" height="4" fill="#7fd4ff" />
+<rect x="976" y="428" width="4" height="4" fill="#7fd4ff" />
+<rect x="980" y="428" width="4" height="4" fill="#7fd4ff" />
+<rect x="984" y="428" width="4" height="4" fill="#7fd4ff" />
+<rect x="988" y="428" width="4" height="4" fill="#7fd4ff" />
+<rect x="964" y="432" width="4" height="4" fill="#7fd4ff" />
+<rect x="968" y="432" width="4" height="4" fill="#7fd4ff" />
+<rect x="972" y="432" width="4" height="4" fill="#7fd4ff" />
+<rect x="976" y="432" width="4" height="4" fill="#7fd4ff" />
+<rect x="980" y="432" width="4" height="4" fill="#7fd4ff" />
+<rect x="984" y="432" width="4" height="4" fill="#7fd4ff" />
+<rect x="968" y="436" width="4" height="4" fill="#7fd4ff" />
+<rect x="972" y="436" width="4" height="4" fill="#7fd4ff" />
+<rect x="976" y="436" width="4" height="4" fill="#7fd4ff" />
+<rect x="980" y="436" width="4" height="4" fill="#7fd4ff" />
+<rect x="964" y="440" width="4" height="4" fill="#7fd4ff" />
+<rect x="968" y="440" width="4" height="4" fill="#7fd4ff" />
+<rect x="972" y="440" width="4" height="4" fill="#7fd4ff" />
+<rect x="976" y="440" width="4" height="4" fill="#7fd4ff" />
+<rect x="980" y="440" width="4" height="4" fill="#7fd4ff" />
+<rect x="984" y="440" width="4" height="4" fill="#7fd4ff" />
+<rect x="964" y="444" width="4" height="4" fill="#7fd4ff" />
+<rect x="968" y="444" width="4" height="4" fill="#7fd4ff" />
+<rect x="980" y="444" width="4" height="4" fill="#7fd4ff" />
+<rect x="984" y="444" width="4" height="4" fill="#7fd4ff" />
+<rect x="960" y="448" width="4" height="4" fill="#7fd4ff" />
+<rect x="988" y="448" width="4" height="4" fill="#7fd4ff" />
+<text x="1014" y="432" text-anchor="start" font-size="17" fill="#d6ecff" font-weight="bold" >PRÉDICTION COVID-19</text>
+<text x="1014" y="454" text-anchor="start" font-size="12" fill="#7fd4ff" font-weight="bold" letter-spacing="1" >MACHINE LEARNING</text>
+<text x="956" y="488" text-anchor="start" font-size="13" fill="#d6ecff" >Comparaison de modèles de prédiction :</text>
+<text x="956" y="506" text-anchor="start" font-size="13" fill="#d6ecff" >régression linéaire, SVM, forêt aléatoire et</text>
+<text x="956" y="524" text-anchor="start" font-size="13" fill="#d6ecff" >réseau de neurones, avec réduction de dimension</text>
+<text x="956" y="542" text-anchor="start" font-size="13" fill="#d6ecff" >par ACP.</text>
+<rect x="956" y="602" width="384" height="2" fill="#2f8cff" opacity=".6"/>
+<text x="956" y="626" text-anchor="start" font-size="12.5" fill="#7f9cc7" >⚙ Scikit-learn · Pandas · Matplotlib</text>
+<text x="1340" y="432" text-anchor="end" font-size="16" fill="#5dffa0" font-weight="bold" >✓</text>
+</svg>

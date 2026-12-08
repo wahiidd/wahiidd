@@ -1,0 +1,249 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 490" width="1400" height="490" shape-rendering="crispEdges" font-family="'Courier New', Courier, monospace">
+<rect width="1400" height="490" fill="#0a1631"/>
+<defs><pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#11244c" stroke-width="1"/></pattern></defs><rect width="1400" height="490" fill="url(#g)"/>
+<rect x="8" y="8" width="1384" height="4" fill="#2f8cff" />
+<rect x="8" y="478" width="1384" height="4" fill="#2f8cff" />
+<rect x="8" y="8" width="4" height="474" fill="#2f8cff" />
+<rect x="1388" y="8" width="4" height="474" fill="#2f8cff" />
+<rect x="16" y="16" width="12" height="4" fill="#7fd4ff" />
+<rect x="16" y="16" width="4" height="12" fill="#7fd4ff" />
+<rect x="1372" y="16" width="12" height="4" fill="#7fd4ff" />
+<rect x="1380" y="16" width="4" height="12" fill="#7fd4ff" />
+<rect x="16" y="462" width="12" height="4" fill="#7fd4ff" />
+<rect x="16" y="462" width="4" height="12" fill="#7fd4ff" />
+<rect x="1372" y="462" width="12" height="4" fill="#7fd4ff" />
+<rect x="1380" y="462" width="4" height="12" fill="#7fd4ff" />
+<text x="700" y="58" text-anchor="middle" font-size="28" fill="#d6ecff" font-weight="bold" letter-spacing="4" >GUILDES</text>
+<text x="700" y="88" text-anchor="middle" font-size="15" fill="#7f9cc7" letter-spacing="2" >▶ ALLIANCES &amp; LEADERSHIP</text>
+<rect x="616" y="464" width="4" height="4" fill="#7fd4ff" opacity="0.8"><animate attributeName="opacity" values="0.8;.1;0.8" dur="3s" repeatCount="indefinite"/></rect>
+<rect x="484" y="464" width="4" height="4" fill="#7fd4ff" opacity="0.3"><animate attributeName="opacity" values="0.3;.1;0.3" dur="2s" repeatCount="indefinite"/></rect>
+<rect x="624" y="460" width="4" height="4" fill="#7fd4ff" opacity="0.5"><animate attributeName="opacity" values="0.5;.1;0.5" dur="3s" repeatCount="indefinite"/></rect>
+<rect x="588" y="464" width="4" height="4" fill="#7fd4ff" opacity="0.3"><animate attributeName="opacity" values="0.3;.1;0.3" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="916" y="464" width="4" height="4" fill="#7fd4ff" opacity="0.5"><animate attributeName="opacity" values="0.5;.1;0.5" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="1020" y="468" width="4" height="4" fill="#7fd4ff" opacity="0.8"><animate attributeName="opacity" values="0.8;.1;0.8" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="1328" y="464" width="4" height="4" fill="#7fd4ff" opacity="0.8"><animate attributeName="opacity" values="0.8;.1;0.8" dur="2s" repeatCount="indefinite"/></rect>
+<rect x="1240" y="464" width="4" height="4" fill="#7fd4ff" opacity="0.8"><animate attributeName="opacity" values="0.8;.1;0.8" dur="5s" repeatCount="indefinite"/></rect>
+<rect x="924" y="468" width="4" height="4" fill="#7fd4ff" opacity="0.8"><animate attributeName="opacity" values="0.8;.1;0.8" dur="3s" repeatCount="indefinite"/></rect>
+<rect x="436" y="464" width="4" height="4" fill="#7fd4ff" opacity="0.8"><animate attributeName="opacity" values="0.8;.1;0.8" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="55" y="112" width="312" height="10" fill="#8a6a3a" />
+<rect x="51" y="108" width="8" height="18" fill="#ffd34d" />
+<rect x="363" y="108" width="8" height="18" fill="#ffd34d" />
+<rect x="71" y="122" width="280" height="280" fill="#0d2a5c" stroke="#ffd34d" stroke-width="3"/>
+<rect x="71" y="402" width="0" height="0" fill="#0a1631" />
+<rect x="71" y="410" width="0" height="0" fill="#0a1631" />
+<rect x="71" y="418" width="0" height="0" fill="#0a1631" />
+<rect x="71" y="426" width="0" height="0" fill="#0a1631" />
+<rect x="71" y="434" width="0" height="0" fill="#0a1631" />
+<rect x="71" y="442" width="0" height="0" fill="#0a1631" />
+<polygon points="71,400 351,400 351,442 211,412 71,442" fill="#0d2a5c" stroke="#ffd34d" stroke-width="3"/>
+<rect x="73" y="396" width="276" height="10" fill="#0d2a5c" />
+<rect x="173" y="142" width="76" height="76" fill="#0a1631" stroke="#ffd34d" stroke-width="3"/>
+<rect x="187" y="156" width="6" height="6" fill="#ffd34d" />
+<rect x="193" y="156" width="6" height="6" fill="#ffd34d" />
+<rect x="199" y="156" width="6" height="6" fill="#ffd34d" />
+<rect x="205" y="156" width="6" height="6" fill="#ffd34d" />
+<rect x="211" y="156" width="6" height="6" fill="#ffd34d" />
+<rect x="217" y="156" width="6" height="6" fill="#ffd34d" />
+<rect x="223" y="156" width="6" height="6" fill="#ffd34d" />
+<rect x="229" y="156" width="6" height="6" fill="#ffd34d" />
+<rect x="187" y="162" width="6" height="6" fill="#ffd34d" />
+<rect x="199" y="162" width="6" height="6" fill="#ffd34d" />
+<rect x="205" y="162" width="6" height="6" fill="#ffd34d" />
+<rect x="211" y="162" width="6" height="6" fill="#ffd34d" />
+<rect x="217" y="162" width="6" height="6" fill="#ffd34d" />
+<rect x="229" y="162" width="6" height="6" fill="#ffd34d" />
+<rect x="187" y="168" width="6" height="6" fill="#ffd34d" />
+<rect x="199" y="168" width="6" height="6" fill="#ffd34d" />
+<rect x="205" y="168" width="6" height="6" fill="#ffd34d" />
+<rect x="211" y="168" width="6" height="6" fill="#ffd34d" />
+<rect x="217" y="168" width="6" height="6" fill="#ffd34d" />
+<rect x="229" y="168" width="6" height="6" fill="#ffd34d" />
+<rect x="187" y="174" width="6" height="6" fill="#ffd34d" />
+<rect x="229" y="174" width="6" height="6" fill="#ffd34d" />
+<rect x="187" y="180" width="6" height="6" fill="#ffd34d" />
+<rect x="199" y="180" width="6" height="6" fill="#ffd34d" />
+<rect x="205" y="180" width="6" height="6" fill="#ffd34d" />
+<rect x="211" y="180" width="6" height="6" fill="#ffd34d" />
+<rect x="217" y="180" width="6" height="6" fill="#ffd34d" />
+<rect x="229" y="180" width="6" height="6" fill="#ffd34d" />
+<rect x="193" y="186" width="6" height="6" fill="#ffd34d" />
+<rect x="205" y="186" width="6" height="6" fill="#ffd34d" />
+<rect x="211" y="186" width="6" height="6" fill="#ffd34d" />
+<rect x="223" y="186" width="6" height="6" fill="#ffd34d" />
+<rect x="199" y="192" width="6" height="6" fill="#ffd34d" />
+<rect x="217" y="192" width="6" height="6" fill="#ffd34d" />
+<rect x="205" y="198" width="6" height="6" fill="#ffd34d" />
+<rect x="211" y="198" width="6" height="6" fill="#ffd34d" />
+<text x="211" y="248" text-anchor="middle" font-size="18" fill="#d6ecff" font-weight="bold" >IHEC ENGLISH</text>
+<text x="211" y="270" text-anchor="middle" font-size="15" fill="#ffd34d" font-weight="bold" >ACADEMY</text>
+<text x="211" y="294" text-anchor="middle" font-size="13" fill="#7f9cc7" >2026 → AUJ.</text>
+<rect x="101" y="308" width="220" height="2" fill="#2f8cff" opacity=".6"/>
+<text x="211" y="334" text-anchor="middle" font-size="13" fill="#d6ecff" >Ambassadeur</text>
+<text x="211" y="356" text-anchor="middle" font-size="13" fill="#d6ecff" >Membre fondateur</text>
+<rect x="381" y="112" width="312" height="10" fill="#8a6a3a" />
+<rect x="377" y="108" width="8" height="18" fill="#ffd34d" />
+<rect x="689" y="108" width="8" height="18" fill="#ffd34d" />
+<rect x="397" y="122" width="280" height="280" fill="#0d2a5c" stroke="#7fd4ff" stroke-width="3"/>
+<rect x="397" y="402" width="0" height="0" fill="#0a1631" />
+<rect x="397" y="410" width="0" height="0" fill="#0a1631" />
+<rect x="397" y="418" width="0" height="0" fill="#0a1631" />
+<rect x="397" y="426" width="0" height="0" fill="#0a1631" />
+<rect x="397" y="434" width="0" height="0" fill="#0a1631" />
+<rect x="397" y="442" width="0" height="0" fill="#0a1631" />
+<polygon points="397,400 677,400 677,442 537,412 397,442" fill="#0d2a5c" stroke="#7fd4ff" stroke-width="3"/>
+<rect x="399" y="396" width="276" height="10" fill="#0d2a5c" />
+<rect x="499" y="142" width="76" height="76" fill="#0a1631" stroke="#7fd4ff" stroke-width="3"/>
+<rect x="513" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="519" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="525" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="531" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="537" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="543" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="549" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="555" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="513" y="162" width="6" height="6" fill="#7fd4ff" />
+<rect x="525" y="162" width="6" height="6" fill="#7fd4ff" />
+<rect x="531" y="162" width="6" height="6" fill="#7fd4ff" />
+<rect x="537" y="162" width="6" height="6" fill="#7fd4ff" />
+<rect x="543" y="162" width="6" height="6" fill="#7fd4ff" />
+<rect x="555" y="162" width="6" height="6" fill="#7fd4ff" />
+<rect x="513" y="168" width="6" height="6" fill="#7fd4ff" />
+<rect x="525" y="168" width="6" height="6" fill="#7fd4ff" />
+<rect x="531" y="168" width="6" height="6" fill="#7fd4ff" />
+<rect x="537" y="168" width="6" height="6" fill="#7fd4ff" />
+<rect x="543" y="168" width="6" height="6" fill="#7fd4ff" />
+<rect x="555" y="168" width="6" height="6" fill="#7fd4ff" />
+<rect x="513" y="174" width="6" height="6" fill="#7fd4ff" />
+<rect x="555" y="174" width="6" height="6" fill="#7fd4ff" />
+<rect x="513" y="180" width="6" height="6" fill="#7fd4ff" />
+<rect x="525" y="180" width="6" height="6" fill="#7fd4ff" />
+<rect x="531" y="180" width="6" height="6" fill="#7fd4ff" />
+<rect x="537" y="180" width="6" height="6" fill="#7fd4ff" />
+<rect x="543" y="180" width="6" height="6" fill="#7fd4ff" />
+<rect x="555" y="180" width="6" height="6" fill="#7fd4ff" />
+<rect x="519" y="186" width="6" height="6" fill="#7fd4ff" />
+<rect x="531" y="186" width="6" height="6" fill="#7fd4ff" />
+<rect x="537" y="186" width="6" height="6" fill="#7fd4ff" />
+<rect x="549" y="186" width="6" height="6" fill="#7fd4ff" />
+<rect x="525" y="192" width="6" height="6" fill="#7fd4ff" />
+<rect x="543" y="192" width="6" height="6" fill="#7fd4ff" />
+<rect x="531" y="198" width="6" height="6" fill="#7fd4ff" />
+<rect x="537" y="198" width="6" height="6" fill="#7fd4ff" />
+<text x="537" y="248" text-anchor="middle" font-size="18" fill="#d6ecff" font-weight="bold" >HEC FINANCE</text>
+<text x="537" y="270" text-anchor="middle" font-size="15" fill="#7fd4ff" font-weight="bold" >ACADEMY</text>
+<text x="537" y="294" text-anchor="middle" font-size="13" fill="#7f9cc7" >2023 – 2026</text>
+<rect x="427" y="308" width="220" height="2" fill="#2f8cff" opacity=".6"/>
+<text x="537" y="334" text-anchor="middle" font-size="13" fill="#d6ecff" >Trésorier (bureau exécutif)</text>
+<text x="537" y="356" text-anchor="middle" font-size="13" fill="#d6ecff" >Chef de projet événements</text>
+<text x="537" y="378" text-anchor="middle" font-size="13" fill="#d6ecff" >Orga. DEVFest Fusion 2025</text>
+<rect x="707" y="112" width="312" height="10" fill="#8a6a3a" />
+<rect x="703" y="108" width="8" height="18" fill="#ffd34d" />
+<rect x="1015" y="108" width="8" height="18" fill="#ffd34d" />
+<rect x="723" y="122" width="280" height="280" fill="#0d2a5c" stroke="#7fd4ff" stroke-width="3"/>
+<rect x="723" y="402" width="0" height="0" fill="#0a1631" />
+<rect x="723" y="410" width="0" height="0" fill="#0a1631" />
+<rect x="723" y="418" width="0" height="0" fill="#0a1631" />
+<rect x="723" y="426" width="0" height="0" fill="#0a1631" />
+<rect x="723" y="434" width="0" height="0" fill="#0a1631" />
+<rect x="723" y="442" width="0" height="0" fill="#0a1631" />
+<polygon points="723,400 1003,400 1003,442 863,412 723,442" fill="#0d2a5c" stroke="#7fd4ff" stroke-width="3"/>
+<rect x="725" y="396" width="276" height="10" fill="#0d2a5c" />
+<rect x="825" y="142" width="76" height="76" fill="#0a1631" stroke="#7fd4ff" stroke-width="3"/>
+<rect x="839" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="845" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="851" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="857" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="863" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="869" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="875" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="881" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="839" y="162" width="6" height="6" fill="#7fd4ff" />
+<rect x="851" y="162" width="6" height="6" fill="#7fd4ff" />
+<rect x="857" y="162" width="6" height="6" fill="#7fd4ff" />
+<rect x="863" y="162" width="6" height="6" fill="#7fd4ff" />
+<rect x="869" y="162" width="6" height="6" fill="#7fd4ff" />
+<rect x="881" y="162" width="6" height="6" fill="#7fd4ff" />
+<rect x="839" y="168" width="6" height="6" fill="#7fd4ff" />
+<rect x="851" y="168" width="6" height="6" fill="#7fd4ff" />
+<rect x="857" y="168" width="6" height="6" fill="#7fd4ff" />
+<rect x="863" y="168" width="6" height="6" fill="#7fd4ff" />
+<rect x="869" y="168" width="6" height="6" fill="#7fd4ff" />
+<rect x="881" y="168" width="6" height="6" fill="#7fd4ff" />
+<rect x="839" y="174" width="6" height="6" fill="#7fd4ff" />
+<rect x="881" y="174" width="6" height="6" fill="#7fd4ff" />
+<rect x="839" y="180" width="6" height="6" fill="#7fd4ff" />
+<rect x="851" y="180" width="6" height="6" fill="#7fd4ff" />
+<rect x="857" y="180" width="6" height="6" fill="#7fd4ff" />
+<rect x="863" y="180" width="6" height="6" fill="#7fd4ff" />
+<rect x="869" y="180" width="6" height="6" fill="#7fd4ff" />
+<rect x="881" y="180" width="6" height="6" fill="#7fd4ff" />
+<rect x="845" y="186" width="6" height="6" fill="#7fd4ff" />
+<rect x="857" y="186" width="6" height="6" fill="#7fd4ff" />
+<rect x="863" y="186" width="6" height="6" fill="#7fd4ff" />
+<rect x="875" y="186" width="6" height="6" fill="#7fd4ff" />
+<rect x="851" y="192" width="6" height="6" fill="#7fd4ff" />
+<rect x="869" y="192" width="6" height="6" fill="#7fd4ff" />
+<rect x="857" y="198" width="6" height="6" fill="#7fd4ff" />
+<rect x="863" y="198" width="6" height="6" fill="#7fd4ff" />
+<text x="863" y="248" text-anchor="middle" font-size="18" fill="#d6ecff" font-weight="bold" >ART REVOLUTION</text>
+<text x="863" y="270" text-anchor="middle" font-size="15" fill="#7fd4ff" font-weight="bold" >IHEC CARTHAGE</text>
+<text x="863" y="294" text-anchor="middle" font-size="13" fill="#7f9cc7" >2025</text>
+<rect x="753" y="308" width="220" height="2" fill="#2f8cff" opacity=".6"/>
+<text x="863" y="334" text-anchor="middle" font-size="13" fill="#d6ecff" >Formateur en sponsoring</text>
+<text x="863" y="356" text-anchor="middle" font-size="13" fill="#d6ecff" >Recherche de partenaires</text>
+<rect x="1033" y="112" width="312" height="10" fill="#8a6a3a" />
+<rect x="1029" y="108" width="8" height="18" fill="#ffd34d" />
+<rect x="1341" y="108" width="8" height="18" fill="#ffd34d" />
+<rect x="1049" y="122" width="280" height="280" fill="#0d2a5c" stroke="#7fd4ff" stroke-width="3"/>
+<rect x="1049" y="402" width="0" height="0" fill="#0a1631" />
+<rect x="1049" y="410" width="0" height="0" fill="#0a1631" />
+<rect x="1049" y="418" width="0" height="0" fill="#0a1631" />
+<rect x="1049" y="426" width="0" height="0" fill="#0a1631" />
+<rect x="1049" y="434" width="0" height="0" fill="#0a1631" />
+<rect x="1049" y="442" width="0" height="0" fill="#0a1631" />
+<polygon points="1049,400 1329,400 1329,442 1189,412 1049,442" fill="#0d2a5c" stroke="#7fd4ff" stroke-width="3"/>
+<rect x="1051" y="396" width="276" height="10" fill="#0d2a5c" />
+<rect x="1151" y="142" width="76" height="76" fill="#0a1631" stroke="#7fd4ff" stroke-width="3"/>
+<rect x="1165" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="1171" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="1177" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="1183" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="1189" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="1195" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="1201" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="1207" y="156" width="6" height="6" fill="#7fd4ff" />
+<rect x="1165" y="162" width="6" height="6" fill="#7fd4ff" />
+<rect x="1177" y="162" width="6" height="6" fill="#7fd4ff" />
+<rect x="1183" y="162" width="6" height="6" fill="#7fd4ff" />
+<rect x="1189" y="162" width="6" height="6" fill="#7fd4ff" />
+<rect x="1195" y="162" width="6" height="6" fill="#7fd4ff" />
+<rect x="1207" y="162" width="6" height="6" fill="#7fd4ff" />
+<rect x="1165" y="168" width="6" height="6" fill="#7fd4ff" />
+<rect x="1177" y="168" width="6" height="6" fill="#7fd4ff" />
+<rect x="1183" y="168" width="6" height="6" fill="#7fd4ff" />
+<rect x="1189" y="168" width="6" height="6" fill="#7fd4ff" />
+<rect x="1195" y="168" width="6" height="6" fill="#7fd4ff" />
+<rect x="1207" y="168" width="6" height="6" fill="#7fd4ff" />
+<rect x="1165" y="174" width="6" height="6" fill="#7fd4ff" />
+<rect x="1207" y="174" width="6" height="6" fill="#7fd4ff" />
+<rect x="1165" y="180" width="6" height="6" fill="#7fd4ff" />
+<rect x="1177" y="180" width="6" height="6" fill="#7fd4ff" />
+<rect x="1183" y="180" width="6" height="6" fill="#7fd4ff" />
+<rect x="1189" y="180" width="6" height="6" fill="#7fd4ff" />
+<rect x="1195" y="180" width="6" height="6" fill="#7fd4ff" />
+<rect x="1207" y="180" width="6" height="6" fill="#7fd4ff" />
+<rect x="1171" y="186" width="6" height="6" fill="#7fd4ff" />
+<rect x="1183" y="186" width="6" height="6" fill="#7fd4ff" />
+<rect x="1189" y="186" width="6" height="6" fill="#7fd4ff" />
+<rect x="1201" y="186" width="6" height="6" fill="#7fd4ff" />
+<rect x="1177" y="192" width="6" height="6" fill="#7fd4ff" />
+<rect x="1195" y="192" width="6" height="6" fill="#7fd4ff" />
+<rect x="1183" y="198" width="6" height="6" fill="#7fd4ff" />
+<rect x="1189" y="198" width="6" height="6" fill="#7fd4ff" />
+<text x="1189" y="248" text-anchor="middle" font-size="18" fill="#d6ecff" font-weight="bold" >INTERACT CLUB</text>
+<text x="1189" y="270" text-anchor="middle" font-size="15" fill="#7fd4ff" font-weight="bold" >TUNIS HOPE</text>
+<text x="1189" y="294" text-anchor="middle" font-size="13" fill="#7f9cc7" >2019 – 2021</text>
+<rect x="1079" y="308" width="220" height="2" fill="#2f8cff" opacity=".6"/>
+<text x="1189" y="334" text-anchor="middle" font-size="13" fill="#d6ecff" >Actions caritatives</text>
+<text x="1189" y="356" text-anchor="middle" font-size="13" fill="#d6ecff" >Sensibilisation</text>
+</svg>
